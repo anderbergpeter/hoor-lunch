@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T15:57:55.261Z",
+  "generatedAt": "2026-11-30T21:38:03.045Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-11-30T15:56:58.341Z",
+      "fetchedAt": "2026-11-30T21:37:13.007Z",
       "ok": true,
       "error": null,
       "source": {
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-11-30T15:56:59.278Z",
+      "fetchedAt": "2026-11-30T21:37:14.009Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -43,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-11-30T15:57:03.349Z",
+      "fetchedAt": "2026-11-30T21:37:18.274Z",
       "ok": true,
       "error": null,
       "source": {
@@ -63,7 +63,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-11-30T15:57:06.253Z",
+      "fetchedAt": "2026-11-30T21:37:20.520Z",
       "ok": true,
       "error": null,
       "source": {
@@ -84,7 +84,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-11-30T15:57:20.798Z",
+      "fetchedAt": "2026-11-30T21:37:32.945Z",
       "ok": true,
       "error": null,
       "source": {
@@ -98,7 +98,7 @@
       "raw": {
         "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid0wvEBhd9pXfMuvMthb6w6rXXAKs9Ugnz965GcfrTpVThn6oCjDFo6K6ozmvAb9R97l",
         "pdfUrl": null,
-        "imageUrl": "https://scontent.xx.fbcdn.net/v/t39.99422-6/921035213_1593122425902318_3036282625503029665_n.png?stp=dst-jpg_tt6&cstp=mx1440x1665&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mrsVXTuN5yYQ7kNvwFyejwR&_nc_oc=AdqFD39SqnkxZ0DFoR0gf9pHtwQeEfoVgGjx1OHgYHAAKOveh1-xbEm75ON9qzFpfCC3Xf6n2bGb55fUbcTLLZeG&_nc_zt=14&_nc_ht=scontent.flas1-1.fna&_nc_gid=0FaZUaEOX7Dn6bggSninLg&_nc_ss=70389&oh=00_AQWDd2Dx8VOxEocXSscy-iAsgehMmzo1Bv-QeaEbC5WlGA&oe=6B135B1C",
+        "imageUrl": "https://scontent.xx.fbcdn.net/v/t39.99422-6/921035213_1593122425902318_3036282625503029665_n.png?stp=dst-jpg_tt6&cstp=mx1440x1665&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mrsVXTuN5yYQ7kNvwE72-GJ&_nc_oc=AdqEOS0BhQo6OTO4bA2bXsFqdErjgM8VgvZj9W5XG6Mu4o-n_E4bg0JI4efKlN6YsNDGbjmAdaRhenuajEGVjz2U&_nc_zt=14&_nc_ht=scontent.fmem1-2.fna&_nc_gid=SYT5RBX99cwb8YeqbetRrA&_nc_ss=70389&oh=00_AQXBSbtk_bGcsSe4FBJGU0plrLGtolLP0iOEH4gZpYvYRQ&oe=6B13CB9C",
         "text": null,
         "ocrText": "\"\"Oppettider.hös:oss\nOver julen:t år:\nLCillejul 23e :\n12-16 0\nSöndagen 27dé--\n12-16\na\nJ Wafton, juldagen\nHch annandagen\nFS NG ee NN\nYXYOIStäöngt Nk",
         "postedAt": "2026-11-22T16:26:59.000Z"
@@ -107,7 +107,7 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-11-30T15:57:35.601Z",
+      "fetchedAt": "2026-11-30T21:37:44.237Z",
       "ok": false,
       "error": "page_fetch_failed:503",
       "source": {
@@ -124,7 +124,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-11-30T15:57:39.383Z",
+      "fetchedAt": "2026-11-30T21:37:47.999Z",
       "ok": true,
       "error": null,
       "source": {
@@ -146,7 +146,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-11-30T15:57:41.501Z",
+      "fetchedAt": "2026-11-30T21:37:51.327Z",
       "ok": true,
       "error": null,
       "source": {
@@ -168,7 +168,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-11-30T15:57:42.715Z",
+      "fetchedAt": "2026-11-30T21:37:52.424Z",
       "ok": true,
       "error": null,
       "source": {
@@ -189,7 +189,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-11-30T15:57:43.553Z",
+      "fetchedAt": "2026-11-30T21:37:52.926Z",
       "ok": true,
       "error": null,
       "source": {
@@ -210,7 +210,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-11-30T15:57:44.536Z",
+      "fetchedAt": "2026-11-30T21:37:53.651Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -228,7 +228,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-11-30T15:57:50.959Z",
+      "fetchedAt": "2026-11-30T21:37:59.958Z",
       "ok": true,
       "error": null,
       "source": {
@@ -249,7 +249,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-11-30T15:57:53.621Z",
+      "fetchedAt": "2026-11-30T21:38:01.823Z",
       "ok": true,
       "error": null,
       "source": {
@@ -270,7 +270,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-11-30T15:57:54.410Z",
+      "fetchedAt": "2026-11-30T21:38:02.387Z",
       "ok": true,
       "error": null,
       "source": {
