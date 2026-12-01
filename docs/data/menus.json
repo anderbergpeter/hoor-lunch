@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T23:31:45.681Z",
+  "generatedAt": "2026-12-01T22:58:05.446Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-11-30T23:30:49.548Z",
+      "fetchedAt": "2026-12-01T22:57:07.741Z",
       "ok": true,
       "error": null,
       "source": {
@@ -18,7 +18,7 @@
         "url": "https://akersberg.se/mat-dryck/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "LUNCHMENY V. 49 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 30/11 Lunch: Stekt fläsk, löksås, kokt potatis, rårörda lingon, persilja Vegetarisk: Helbakad blomkål, parmesan, pesto, rostade fröer, picklad rödlök Tisdag 1/12 Lunch: Kyckling i panang curry, morot, paprika, blomkål, thaibasilika, jasminris Vegetarisk: Tofu i panang curry, morot, paprika, blomkål, thaibasilika, jasminris Onsdag 2/12 Lunch: Fiskgratäng med dillsås, räkor, purjolök, citron, potatisstomp Vegetarisk: Krämig jordärtskocksoppa, krutonger, fröer Torsdag 3/12 Lunch: Köttfärslimpa, svampsås, potatispuré, svartvinbärsgelé, haricotsverts Vegetarisk: Bakad spetskål, hummus, rostade kikärtor, fetaost Fredag 4/12 Lunch: Dijon och pankostekt kotlett, timjan och senapstuvad spetskål, rostad potatis Vegetarisk: Dijon och pankostekt aubergine, timjan och senapstuvad spetskål, potatis Lördag 5/12 Lunch: Porchetta, soltorkadtomatsky, rostade rotfrukter, fetaost, spenat Vegetarisk: Friterad pannoumi, soltorkad tomatsås, rostade rotfrukter, fetaost Söndag 6/12 SMAKER FRÅN ÅKERSBERG A la carte Boka bord Köket öppet måndag &#8211; lördag 16.30 – 20.30. Serveringen har öppet längre. Förrätter Kammussla &#8211; 145 kr Kallrökt kammussla med grönt äpple, lingon och pepparrotsemulsion Lax &#8211; 145 kr Bakad och lättsaltad lax från Skagen med picklad butternutpumpa, forellrom och krämig butternutsås Huvudrätter Anka &#8211; 325 kr Lättstekt ankbröst, stekt palsternacka, palsternackspuré, shimejisvamp och körsbärssmaksatt demi-glace Dagens fisk &#8211; 325 kr Lättstekt ankbröst, stekt palsternacka, palsternackspuré, shimejisvamp och körsbärssmaksatt de",
+        "text": "LUNCHMENY V. 49 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 30/11 Lunch: Stekt fläsk, löksås, kokt potatis, rårörda lingon, persilja Vegetarisk: Helbakad blomkål, parmesan, pesto, rostade fröer, picklad rödlök Tisdag 1/12 Lunch: Kyckling i panang curry, morot, paprika, blomkål, thaibasilika, jasminris Vegetarisk: Tofu i panang curry, morot, paprika, blomkål, thaibasilika, jasminris Onsdag 2/12 Lunch: Fiskgratäng med dillsås, räkor, purjolök, citron, potatisstomp Vegetarisk: Krämig jordärtskocksoppa, krutonger, fröer Torsdag 3/12 Lunch: Köttfärslimpa, svampsås, potatispuré, svartvinbärsgelé, haricotsverts Vegetarisk: Bakad spetskål, hummus, rostade kikärtor, fetaost Fredag 4/12 Lunch: Dijon och pankostekt kotlett, timjan och senapstuvad spetskål, rostad potatis Vegetarisk: Dijon och pankostekt aubergine, timjan och senapstuvad spetskål, potatis Lördag 5/12 Lunch: Porchetta, soltorkadtomatsky, rostade rotfrukter, fetaost, spenat Vegetarisk: Friterad pannoumi, soltorkad tomatsås, rostade rotfrukter, fetaost Söndag 6/12 SMAKER FRÅN ÅKERSBERG A la carte Boka bord Köket öppet måndag &#8211; lördag 16.30 – 20.30. Serveringen har öppet längre. Förrätter Kammussla &#8211; 145 kr Kallrökt kammussla med grönt äpple, lingon och pepparrotsemulsion Lax &#8211; 145 kr Bakad och lättsaltad lax från Skagen med picklad butternutpumpa, forellrom och krämig butternutsås Huvudrätter Anka &#8211; 325 kr Lättstekt ankbröst, stekt palsternacka, palsternackspuré, shimejisvamp och körsbärssmaksatt demi-glace Dagens fisk &#8211; 325 kr Tempererad fisk med stekt brysselkål, rotselleripuré och vitvinssås med brynt smör Kungsmussli",
         "ocrText": null,
         "postedAt": null
       }
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-11-30T23:30:52.080Z",
+      "fetchedAt": "2026-12-01T22:57:08.356Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -43,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-11-30T23:30:56.000Z",
+      "fetchedAt": "2026-12-01T22:57:12.341Z",
       "ok": true,
       "error": null,
       "source": {
@@ -53,17 +53,17 @@
       "week": null,
       "raw": {
         "url": "https://hoorsgastis.se/restaurang/lunch/",
-        "pdfUrl": "https://hoorsgastis.se/wp-content/uploads/2026/11/dagens-v48-1.pdf",
-        "imageUrl": null,
-        "text": "LUNCH v. 48\nVår fräscha salladsbuffé, kaffe & kaka ingår. Barn 3-12 år, 85:-\nTisdag-Fredag kl. 11.30-13.30 Pris 150:-\nLördag 12-14 Pris 175:- Välkomna!\nTISDAG: Färsbiff bourguignon, bacon, svamp, syltlök & potatisstomp\nONSDAG: Panerad flundra, remouladsås, ärtor & kokt dillpotatis\nTORSDAG: Raggmunk, stekt fläsk & lingon. Pannkakor, sylt & grädde\nFREDAG: Fläskfilé, pepparsås, stekt potatis & haricots verts\nLÖRDAG: Fläskfilé, pepparsås, stekt potatis & haricots verts\nVEG: Okonomiyaki toppad med BBQsås, ingefärsmajo & grönt\nALLTID: Äggakaga med stekt fläsk & lingon (225:-)\nBoka på 0413-220 10 eller info@hoorsgastis.se",
-        "ocrText": null,
+        "pdfUrl": null,
+        "imageUrl": "https://hoorsgastis.se/wp-content/uploads/2026/12/FB_IMG_1796116245979.jpg",
+        "text": null,
+        "ocrText": "< LUNCH v.49\nMg < : :\na Vår fräscha salladsbuffé, kaffe & kaka ingår. Barn 3-12 år, 85:-\nTiadag-Fredag kl. II.30-13.30 Pris 150:-\nlördag 12-149 Pruia I75.:- Välkomna!\nTISDAG: Wallenbergare, potatismos, ärtor & brynt smör\nONSDAG: Ungersk gulasch, potatismos, picklad lök & créme fraiche\nTORSDAG: Raggmunk, stekt fläsk & lingon. Pannkakor, sylt & grädde\nFREDAG: Kalkonbröst, rostade rotfrukter, brysselkål & dragonsås\nLÖRDAG: Kalkonbröst, rostade rotfrukter, brysselkål & dragonsås\nVEG: Grön ärtrisotto, friterad halloumi & salta mandlar\n—R \"NORR: 0\nSEE i mem (SEE i Pome r HO Ö RS\n1 ADANdAR Kn\n Bokå på 0413-220 10 eller infoehoorsgastis.se Yästgsfvaregår",
         "postedAt": null
       }
     },
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-11-30T23:30:58.266Z",
+      "fetchedAt": "2026-12-01T22:57:16.085Z",
       "ok": true,
       "error": null,
       "source": {
@@ -84,7 +84,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-11-30T23:31:11.247Z",
+      "fetchedAt": "2026-12-01T22:57:30.919Z",
       "ok": true,
       "error": null,
       "source": {
@@ -96,9 +96,9 @@
       },
       "week": null,
       "raw": {
-        "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid0wvEBhd9pXfMuvMthb6w6rXXAKs9Ugnz965GcfrTpVThn6oCjDFo6K6ozmvAb9R97l",
+        "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid031HiNKeWSZNYVEaumMNtn2mU7WzfwmV4BCVqJzZwUWJh8UpTso1dQoSzbydvz8UJSl",
         "pdfUrl": null,
-        "imageUrl": "https://scontent.xx.fbcdn.net/v/t39.99422-6/921035213_1593122425902318_3036282625503029665_n.png?stp=dst-jpg_tt6&cstp=mx1440x1665&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mrsVXTuN5yYQ7kNvwGS6Iem&_nc_oc=Ado19yzN44wllcbJ5Kn3t56Vknome1WXwZo3paDC7bVgLoDXeiUbMFF6pQJxKqxoJ31K1baKtTi3Xjz0zaUr6sA9&_nc_zt=14&_nc_ht=scontent.fosu2-1.fna&_nc_gid=tOBdFdZ_eD8O-f54LSWJoA&_nc_ss=70389&oh=00_AQWEgcYFUshvCCi52-kHiwiQbxac21_bnY2GIcfNOIW4_Q&oe=6B13CB9C",
+        "imageUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/921035213_1593122425902318_3036282625503029665_n.png?stp=dst-jpg_tt6&cstp=mx1440x1665&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mrsVXTuN5yYQ7kNvwFrGe7u&_nc_oc=Ado-6zNnDQWfTVqt0KZ7wh7ZvIBtBq4MTDv63C7N67KyD9CjGoHn721oVbtWmrfrGva4jwc29kthLVSzbf4ZBtoV&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=IIR-x9DZzFb7pfDYC0hLVQ&_nc_ss=70389&oh=00_AQWT5pxLDWGV9V4UX3HXuQ32E0tjT22Zq9oZOCm-OrCp8w&oe=6B151D1C",
         "text": null,
         "ocrText": "\"\"Oppettider.hös:oss\nOver julen:t år:\nLCillejul 23e :\n12-16 0\nSöndagen 27dé--\n12-16\na\nJ Wafton, juldagen\nHch annandagen\nFS NG ee NN\nYXYOIStäöngt Nk",
         "postedAt": "2026-11-22T16:26:59.000Z"
@@ -107,9 +107,9 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-11-30T23:31:25.525Z",
+      "fetchedAt": "2026-12-01T22:57:48.714Z",
       "ok": false,
-      "error": "request to https://pizzeriakreta.se/meny/ failed, reason: ",
+      "error": "page_fetch_failed:503",
       "source": {
         "type": "kreta-html",
         "url": "https://pizzeriakreta.se/meny/"
@@ -117,14 +117,14 @@
       "week": null,
       "raw": {
         "ok": false,
-        "error": "request to https://pizzeriakreta.se/meny/ failed, reason: ",
+        "error": "page_fetch_failed:503",
         "url": "https://pizzeriakreta.se/meny/"
       }
     },
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-11-30T23:31:29.190Z",
+      "fetchedAt": "2026-12-01T22:57:52.186Z",
       "ok": true,
       "error": null,
       "source": {
@@ -146,7 +146,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-11-30T23:31:30.954Z",
+      "fetchedAt": "2026-12-01T22:57:53.666Z",
       "ok": true,
       "error": null,
       "source": {
@@ -168,7 +168,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-11-30T23:31:32.149Z",
+      "fetchedAt": "2026-12-01T22:57:54.698Z",
       "ok": true,
       "error": null,
       "source": {
@@ -189,7 +189,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-11-30T23:31:33.021Z",
+      "fetchedAt": "2026-12-01T22:57:55.229Z",
       "ok": true,
       "error": null,
       "source": {
@@ -210,7 +210,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-11-30T23:31:33.740Z",
+      "fetchedAt": "2026-12-01T22:57:55.960Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -228,7 +228,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-11-30T23:31:40.003Z",
+      "fetchedAt": "2026-12-01T22:58:02.161Z",
       "ok": true,
       "error": null,
       "source": {
@@ -249,7 +249,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-11-30T23:31:41.845Z",
+      "fetchedAt": "2026-12-01T22:58:03.990Z",
       "ok": true,
       "error": null,
       "source": {
@@ -270,7 +270,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-11-30T21:38:02.387Z",
+      "fetchedAt": "2026-12-01T22:58:04.980Z",
       "ok": true,
       "error": null,
       "source": {
@@ -286,9 +286,7 @@
         "text": "Eddis Grill Hem Meny\nTakeaway\nOm oss\nKontakt\nEddis Grill\nEddis Grill\nBeställ Online Smakrika Snabbmatsrätter hos Eddis Grill i Höör!\nÖppet Alla Dagar 10:30 - 21:00\nSe menyn Eddi's: Din destination för äkta svensk snabbmat i hjärtat av Skåne\nVälkommen till Eddis, en älskad destination i Höör sedan 1988 för äkta, välsmakande svensk snabbmat. Hos oss är kvaliteten alltid i fokus, oavsett om du väljer en klassisk rätt eller något nytt och spännande.Vi startade med en enkel vision att leverera högkvalitativ snabbmat, och det har gjort oss till en central del av Höör. Vårt engagemang för vänligt bemötande och god mat har gjort oss till en favorit bland både lokalbefolkning och besökare.Eddis är mer än en restaurang; det är en samlingsplats för gemenskap och goda minnen. Vi ser fram emot att välkomna dig till Eddis.\nKONTAKTA OSS\n0413-23922 Längtar du efter mumsig snabbmat? Ring Eddis Grill för att beställa din favorit idag. Ät på plats eller ta med hem - vi har det du behöver. Ring nu och njut av en smakrik måltid!\nÖppettider\nMåndag - Söndag 10:30 - 21:00 Adress\nNya Sätoftavägen 1\n243 34 Höör\nSweden Eddis Grill\nEddis Grill",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "request to https://eddisgrill.se/ failed, reason: "
+      }
     }
   ]
 }
