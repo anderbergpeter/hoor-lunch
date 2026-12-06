@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T15:53:34.866Z",
+  "generatedAt": "2026-12-06T15:52:40.754Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-05T15:52:37.684Z",
+      "fetchedAt": "2026-12-06T15:51:47.187Z",
       "ok": true,
       "error": null,
       "source": {
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-05T15:52:38.704Z",
+      "fetchedAt": "2026-12-06T15:51:48.007Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -43,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-05T15:52:43.186Z",
+      "fetchedAt": "2026-12-06T15:51:52.039Z",
       "ok": true,
       "error": null,
       "source": {
@@ -63,7 +63,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-05T15:52:49.207Z",
+      "fetchedAt": "2026-12-06T15:51:55.126Z",
       "ok": true,
       "error": null,
       "source": {
@@ -84,7 +84,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-12-05T15:53:02.881Z",
+      "fetchedAt": "2026-12-06T15:52:09.153Z",
       "ok": true,
       "error": null,
       "source": {
@@ -96,9 +96,9 @@
       },
       "week": null,
       "raw": {
-        "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid0qyLzrFBFcg5ZFDe2qJjb6RNVTvwE2hkwhmL5b1nEUGcNd7Rod3etjrR4w6pQ6CyEl",
+        "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid02upni2v75U4YdPtaz1PXZ97oUn4UT7Z6AZBh7XgPk4muYPxQCFx91DykERe1Y6rRBl",
         "pdfUrl": null,
-        "imageUrl": "https://scontent.xx.fbcdn.net/v/t39.99422-6/930288514_2176996342924719_9119042855721160024_n.png?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jBMmBBrMeUwQ7kNvwGQrZA3&_nc_oc=Adr3Xx-MC6l-lacgHmu-5rjJyIwgZM0AXQMURxgkIOh8785-cM3BERbmqSJA4zPH6zc&_nc_zt=14&_nc_ht=scontent.find1-1.fna&_nc_gid=zwJ1o9OtGYSwaNzvHin0Lw&_nc_ss=70389&oh=00_AQWQKJQfitCV-A0fTtH9SuG7CHCztzD71aSnUGlVnP-E0g&oe=6B1A006F",
+        "imageUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930288514_2176996342924719_9119042855721160024_n.png?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JDLsqbQ5NJcQ7kNvwF5HLrU&_nc_oc=Adr6tyZqo0AZM-d9DWiDFod9c_Infx4i5jzHE5poZZEaNpRnh82mhy6XhrkoB-D2So4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=T4XcEKveql301hhcaURMzg&_nc_ss=70389&oh=00_AQWjmS1OZdMC74hwD9XYfrZINvrGnfUTXGCZM8TRFKkVlA&oe=6B1B51EF",
         "text": null,
         "ocrText": "☆☆☆NU ÄR TOMTEN OCH STJÄRNAN PÅ PLATS☆☆☆\n\nVarmt Välkommen till vårt #vardagsrum och känn #julstämning 🤶🎅 ta en #frukost  #lunch eller en #gofika 🌲\n\n@53mcdee_karinbremer  har alla sina fina konstverk till salu hos oss! Finaste julklappen hittar du här!\n🌲🎅🤶🌲🎅🤶🌲🎅🤶🌲🎅🤶🌲🎅🤶\n\n. - q | | h\nSEE. ARNE 3 |\n| FEET IN CR é |\nng SS WU\nFRE a LR kö SN no\nI Lig CLREEEE Tr — > — —N\n| | ca Hå EON ä. S tb — É = sir > NAN As : - rå ha or |\nIfa fal äg An\n| | FAN ah SN p NN KAT :\n4 | Snr | Sn. HG | >\n| bf AR SG 5 ia AN VS\n| TEN for ÅN I TR ; OR\n| 38 Kd NO. yenen :\nEr cd RO SAD Tr |\n20: 2 INR NE > i 2 — \"=== — LL\nJIE fm |\nRN vt Tv | SE\n—— I RES = a\n2 vv FE SR — föng 4.\n| fr 5 5 - Te Sena\n|) i T ; J AR 9) RENT\n| hade Ps JAN ES j ÖS\n| = FR ÅSE fe VD FT\n> = es) ENT Jo AT « Hj Si) ip 4\n| $ SEEN SER 7 2AbivA\nI ; + SE yr 5\n> FOG\nMN |\n: NN Ne",
         "postedAt": "2026-12-04T07:33:29.000Z"
@@ -107,7 +107,7 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-05T15:53:15.802Z",
+      "fetchedAt": "2026-12-06T15:52:23.436Z",
       "ok": false,
       "error": "page_fetch_failed:503",
       "source": {
@@ -124,7 +124,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-05T15:53:19.802Z",
+      "fetchedAt": "2026-12-06T15:52:27.290Z",
       "ok": true,
       "error": null,
       "source": {
@@ -146,7 +146,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-05T15:53:21.576Z",
+      "fetchedAt": "2026-12-06T15:52:28.964Z",
       "ok": true,
       "error": null,
       "source": {
@@ -168,7 +168,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-05T15:53:23.134Z",
+      "fetchedAt": "2026-12-06T15:52:30.324Z",
       "ok": true,
       "error": null,
       "source": {
@@ -189,7 +189,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-05T15:53:24.004Z",
+      "fetchedAt": "2026-12-06T15:52:30.987Z",
       "ok": true,
       "error": null,
       "source": {
@@ -210,7 +210,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-05T15:53:24.849Z",
+      "fetchedAt": "2026-12-06T15:52:31.678Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -228,7 +228,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-05T15:53:31.469Z",
+      "fetchedAt": "2026-12-06T15:52:38.117Z",
       "ok": true,
       "error": null,
       "source": {
@@ -249,7 +249,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-05T15:53:33.793Z",
+      "fetchedAt": "2026-12-06T15:52:40.022Z",
       "ok": true,
       "error": null,
       "source": {
@@ -262,7 +262,7 @@
         "url": "https://www.matokaka.se/meny-1",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Meny | Matokaka\ntop of page Meny\nTack för denna säsongen.\nVi öppnar igen 15 mars 2027.\n&Ouml;nskas catering vänligen kontakta oss på\ninfo@matokaka.se\nR estaurangen är stängt för säsongen\n​\n​\n​\n​\nbottom of page",
+        "text": "-->\nMeny | Matokaka\ntop of page Meny\nTack för denna säsongen.\nVi öppnar igen 15 mars 2027.\n&Ouml;nskas catering vänligen kontakta oss på\ninfo@matokaka.se\nR estaurangen är stängt för säsongen\n​\n​\n​\n​\nbottom of page",
         "ocrText": null,
         "postedAt": null
       }
@@ -270,7 +270,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-05T15:53:34.135Z",
+      "fetchedAt": "2026-12-06T15:52:40.192Z",
       "ok": true,
       "error": null,
       "source": {
