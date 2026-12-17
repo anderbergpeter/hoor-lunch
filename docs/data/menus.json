@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T19:06:19.523Z",
+  "generatedAt": "2026-12-17T11:11:16.233Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-16T19:04:42.886Z",
+      "fetchedAt": "2026-12-17T11:09:42.764Z",
       "ok": true,
       "error": null,
       "source": {
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-16T19:04:43.928Z",
+      "fetchedAt": "2026-12-17T11:09:43.850Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -43,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-16T19:04:48.273Z",
+      "fetchedAt": "2026-12-17T11:09:47.841Z",
       "ok": true,
       "error": null,
       "source": {
@@ -63,7 +63,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-16T19:04:52.098Z",
+      "fetchedAt": "2026-12-17T11:09:52.238Z",
       "ok": true,
       "error": null,
       "source": {
@@ -104,12 +104,12 @@
         "postedAt": "2026-12-04T07:33:29.000Z"
       },
       "stale": true,
-      "staleError": "apify_no_lunch_post_found: ocr https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (2 chars) | ocr https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
+      "staleError": "apify_no_lunch_post_found: ocr https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (2 chars) | ocr https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
     },
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-16T19:06:00.962Z",
+      "fetchedAt": "2026-12-17T11:10:56.714Z",
       "ok": false,
       "error": "page_fetch_failed:503",
       "source": {
@@ -126,7 +126,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-16T19:06:04.891Z",
+      "fetchedAt": "2026-12-17T11:11:00.607Z",
       "ok": true,
       "error": null,
       "source": {
@@ -148,7 +148,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-16T19:06:06.698Z",
+      "fetchedAt": "2026-12-17T11:11:02.842Z",
       "ok": true,
       "error": null,
       "source": {
@@ -170,7 +170,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-16T19:06:07.945Z",
+      "fetchedAt": "2026-12-17T11:11:04.060Z",
       "ok": true,
       "error": null,
       "source": {
@@ -191,7 +191,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-16T19:06:08.663Z",
+      "fetchedAt": "2026-12-17T11:11:04.910Z",
       "ok": true,
       "error": null,
       "source": {
@@ -212,7 +212,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-16T19:06:09.591Z",
+      "fetchedAt": "2026-12-17T11:11:05.943Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -230,7 +230,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-16T19:06:16.383Z",
+      "fetchedAt": "2026-12-17T11:11:12.777Z",
       "ok": true,
       "error": null,
       "source": {
@@ -251,7 +251,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-16T19:06:18.499Z",
+      "fetchedAt": "2026-12-17T11:11:15.330Z",
       "ok": true,
       "error": null,
       "source": {
@@ -272,7 +272,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-16T19:06:18.754Z",
+      "fetchedAt": "2026-12-17T11:11:15.449Z",
       "ok": true,
       "error": null,
       "source": {
