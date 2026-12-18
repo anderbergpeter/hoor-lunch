@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T15:19:31.294Z",
+  "generatedAt": "2026-12-18T10:43:41.830Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-17T15:18:08.414Z",
+      "fetchedAt": "2026-12-18T10:42:20.898Z",
       "ok": true,
       "error": null,
       "source": {
@@ -18,7 +18,7 @@
         "url": "https://akersberg.se/mat-dryck/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "LUNCHMENY V. 51 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 14/12 Lunch: Pulled pork, ljummen tomat och bönsalsa, ris, crèmefraiche Vegetarisk: Pulled oumph, ljummen tomat och bönsalsa, ris, crèmefraiche Tisdag 15/12 Lunch: Stekt kalkobröst, rostade rotfrukter, Dijon sås, bacon och lök smul, spenat Vegetarisk: Tortellini med spenat och ricotta, stekta grönsaker, pestosås Onsdag 16/12 Lunch: Ugnsbakad fisk, hummersås, räkor, krossad dillpotatis, bakad gulbeta Vegetarisk: Stekt fetaost, oliver, kapris, ljummen couscoussallad Torsdag 17/12 Lunch: Kalvfärsbiffar, brynt smör, gröna ärtor, rårörda lingon, potatispuré Vegetarisk: Vegetariska Wallenbergare, brynt smör, gröna ärtor, rårörda lingon, potatispuré Fredag 18/12 Lunch: Helstekt kotlett, svampsås, rostad potatis, gröna bönor, svartvinbärsgelé Vegetarisk: Anamma färsbiffar, peppargräddsås, rödlöksmarmelad, potatisstomp Lördag 19/12 Lunch: Parmesan grillad kycklingfilé, rostad tomat sås, gnocchi, basilikaolja, grana padana Vegetarisk: Parmesan grillad aubergine, rostad tomat sås, gnocchi, basilikaolja, grana padana Söndag 20/12 Lunch: Ångad kolja, Sandefjord sås, gröna ärtor, potatis, gurka Vegetarisk: Risoni, svamp, friterad pannoumi, rucola A la carte Boka bord Köket öppet måndag &#8211; lördag 16.30 – 20.30. Serveringen har öppet längre. Förrätter Kammussla &#8211; 145 kr Kallrökt kammussla med grönt äpple, lingon och pepparrotsemulsion Lax &#8211; 145 kr Bakad och lättsaltad lax från Skagen med picklad butternutpumpa, forellrom och krämig butternutsås Huvudrätter Anka &#8211; 325 kr Lättstekt ankbröst, stekt palsternacka, palsternackspuré, shimejisv",
+        "text": "LUNCHMENY V. 51 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 14/12 Lunch: Pulled pork, ljummen tomat och bönsalsa, ris, crèmefraiche Vegetarisk: Pulled oumph, ljummen tomat och bönsalsa, ris, crèmefraiche Tisdag 15/12 Lunch: Stekt kalkobröst, rostade rotfrukter, Dijon sås, bacon och lök smul, spenat Vegetarisk: Tortellini med spenat och ricotta, stekta grönsaker, pestosås Onsdag 16/12 Lunch: Ugnsbakad fisk, hummersås, räkor, krossad dillpotatis, bakad gulbeta Vegetarisk: Stekt fetaost, oliver, kapris, ljummen couscoussallad Torsdag 17/12 Lunch: Kalvfärsbiffar, brynt smör, gröna ärtor, rårörda lingon, potatispuré Vegetarisk: Vegetariska Wallenbergare, brynt smör, gröna ärtor, rårörda lingon, potatispuré Fredag 18/12 Lunch: Helstekt kotlett, svampsås, rostad potatis, gröna bönor, svartvinbärsgelé Vegetarisk: Anamma färsbiffar, peppargräddsås, rödlöksmarmelad, potatisstomp Lördag 19/12 Lunch: Parmesan grillad kycklingfilé, rostad tomat sås, gnocchi, basilikaolja, grana padana Vegetarisk: Parmesan grillad aubergine, rostad tomat sås, gnocchi, basilikaolja, grana padana Söndag 20/12 Lunch: Ångad kolja, Sandefjord sås, gröna ärtor, potatis, gurka Vegetarisk: Risoni, svamp, friterad pannoumi, rucola LUNCHMENY V. 52 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 21/12 Lunch: Pytt Bellman, gräddsås, stekt ägg, inlagda rödbetor, persilja, saltgurka Vegetarisk: Vegetarisk Pytt Bellman, gräddsås, stekt ägg, saltgurka, persilja Tisdag 22/12 Lunch: Ste",
         "ocrText": null,
         "postedAt": null
       }
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-17T15:18:09.347Z",
+      "fetchedAt": "2026-12-18T10:42:21.847Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -43,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-17T15:18:13.673Z",
+      "fetchedAt": "2026-12-18T10:42:25.793Z",
       "ok": true,
       "error": null,
       "source": {
@@ -63,7 +63,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-17T15:18:16.486Z",
+      "fetchedAt": "2026-12-18T10:42:28.017Z",
       "ok": true,
       "error": null,
       "source": {
@@ -84,7 +84,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-12-13T22:02:12.654Z",
+      "fetchedAt": "2026-12-18T10:42:43.770Z",
       "ok": true,
       "error": null,
       "source": {
@@ -96,15 +96,10 @@
       },
       "week": null,
       "raw": {
-        "url": "https://www.facebook.com/cafeoldfashion/posts/pfbid0qkgWEKfWAG9vfrU8TBBVdDkfFBaBKYHWLaN1XbutiaviYJvuT3uAjvT6BRoah35fl",
-        "pdfUrl": null,
-        "imageUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/930288514_2176996342924719_9119042855721160024_n.png?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=o_n93dW2VnAQ7kNvwHTOAwl&_nc_oc=AdpVuECJJGNpzYpsNrEgIPDjKSAF_3eUArbtTEJ0EhfeF5nnpr8YIiRYzC_cssBc3jM&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=fiswVzgpC_bF9Ktk9UbrQQ&_nc_ss=70389&oh=00_AQWW-vqcjQOBM1DWAKgQK9Rp1MVD3uENV06Y8gTOTm0SQw&oe=6B24FCEF",
-        "text": null,
-        "ocrText": "☆☆☆NU ÄR TOMTEN OCH STJÄRNAN PÅ PLATS☆☆☆\n\nVarmt Välkommen till vårt #vardagsrum och känn #julstämning 🤶🎅 ta en #frukost  #lunch eller en #gofika 🌲\n\n@53mcdee_karinbremer  har alla sina fina konstverk till salu hos oss! Finaste julklappen hittar du här!\n🌲🎅🤶🌲🎅🤶🌲🎅🤶🌲🎅🤶🌲🎅🤶\n\n. - q | | h\nSEE. ARNE 3 |\n| FEET IN CR é |\nng SS WU\nFRE a LR kö SN no\nI Lig CLREEEE Tr — > — —N\n| | ca Hå EON ä. S tb — É = sir > NAN As : - rå ha or |\nIfa fal äg An\n| | FAN ah SN p NN KAT :\n4 | Snr | Sn. HG | >\n| bf AR SG 5 ia AN VS\n| TEN for ÅN I TR ; OR\n| 38 Kd NO. yenen :\nEr cd RO SAD Tr |\n20: 2 INR NE > i 2 — \"=== — LL\nJIE fm |\nRN vt Tv | SE\n—— I RES = a\n2 vv FE SR — föng 4.\n| fr 5 5 - Te Sena\n|) i T ; J AR 9) RENT\n| hade Ps JAN ES j ÖS\n| = FR ÅSE fe VD FT\n> = es) ENT Jo AT « Hj Si) ip 4\n| $ SEEN SER 7 2AbivA\nI ; + SE yr 5\n> FOG\nMN |\n: NN Ne",
-        "postedAt": "2026-12-04T07:33:29.000Z"
+        "url": "https://www.facebook.com/cafeoldfashion/",
+        "note": "Lunchmenyn publiceras på Facebook/Instagram"
       },
-      "stale": true,
-      "staleError": "apify_no_lunch_post_found: ocr https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (2 chars) | ocr https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
+      "linkOnly": true
     },
     {
       "placeId": "kreta",
@@ -124,12 +119,14 @@
         "text": "Lunch erbjudande\nLunch erbjudande 1+2\nValfri dricka, bröd, smör och kaffe ingår.\nServeras mån-fre 11:00 - 14:00.\nVi tar emot stora beställningar från företag eller privata fester. Pris enligt överenskommelse.\nPommestallrik..............................50:-\nLunch erbjudande 1. 115:-\nPizza 01-14\nHamburgertallrik 90 gr\nFalafelrulle\nFalafeltallrik\nKebab i bröd\nLunch erbjudande 2. 115:-\nPizza 15-80\nKebab\nSallader\nFalafel\nBakad potatis\nA la carte (ej fläskfilé)\nStudentrabatt med studentkort!\nVår meny\nA la carte\n01.\nGrillbiff\n120:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\n02.\nSchnitzel\n120:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\n03.\nRödspätta\n120:-\nstekt potatis eller pommes, mix sallad, remouladesås\n04.\nKycklingfilé\n120:-\nstekt potatis eller pommes, mix sallad, remouladesås\n05.\nFläskfilé\n138:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\nSallader\nVi serverar nybakat bröd till alla sallader\n01.\nKebabsallad\n110:-\nkebabkött, sallad, tomat, gurka, lök, majs, feferoni, valfri sås\n02.\nRäksallad\n110:-\nräkor, sallad, tomat, gurka, lök, majs, citron, valfri sås\n03.\nKycklingsallad\n110:-\nkyckling, sallad, tomat, gurka, lök, majs, valfri sås\n04.\nTonfis",
         "ocrText": null,
         "postedAt": null
-      }
+      },
+      "stale": true,
+      "staleError": "request to https://pizzeriakreta.se/meny/ failed, reason: "
     },
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-17T15:19:14.748Z",
+      "fetchedAt": "2026-12-18T10:43:24.623Z",
       "ok": true,
       "error": null,
       "source": {
@@ -151,7 +148,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-17T15:19:17.812Z",
+      "fetchedAt": "2026-12-18T10:43:25.907Z",
       "ok": true,
       "error": null,
       "source": {
@@ -173,7 +170,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-17T15:19:19.124Z",
+      "fetchedAt": "2026-12-18T10:43:27.191Z",
       "ok": true,
       "error": null,
       "source": {
@@ -194,7 +191,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-17T15:19:20.062Z",
+      "fetchedAt": "2026-12-18T10:43:27.714Z",
       "ok": true,
       "error": null,
       "source": {
@@ -215,7 +212,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-17T15:19:20.903Z",
+      "fetchedAt": "2026-12-18T10:43:28.543Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -233,7 +230,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-17T15:19:28.036Z",
+      "fetchedAt": "2026-12-18T10:43:35.578Z",
       "ok": true,
       "error": null,
       "source": {
@@ -254,7 +251,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-17T15:19:30.399Z",
+      "fetchedAt": "2026-12-18T10:43:37.897Z",
       "ok": true,
       "error": null,
       "source": {
@@ -291,7 +288,9 @@
         "text": "Eddis Grill Hem Meny\nTakeaway\nOm oss\nKontakt\nEddis Grill\nEddis Grill\nBeställ Online Smakrika Snabbmatsrätter hos Eddis Grill i Höör!\nÖppet Alla Dagar 10:30 - 21:00\nSe menyn Eddi's: Din destination för äkta svensk snabbmat i hjärtat av Skåne\nVälkommen till Eddis, en älskad destination i Höör sedan 1988 för äkta, välsmakande svensk snabbmat. Hos oss är kvaliteten alltid i fokus, oavsett om du väljer en klassisk rätt eller något nytt och spännande.Vi startade med en enkel vision att leverera högkvalitativ snabbmat, och det har gjort oss till en central del av Höör. Vårt engagemang för vänligt bemötande och god mat har gjort oss till en favorit bland både lokalbefolkning och besökare.Eddis är mer än en restaurang; det är en samlingsplats för gemenskap och goda minnen. Vi ser fram emot att välkomna dig till Eddis.\nKONTAKTA OSS\n0413-23922 Längtar du efter mumsig snabbmat? Ring Eddis Grill för att beställa din favorit idag. Ät på plats eller ta med hem - vi har det du behöver. Ring nu och njut av en smakrik måltid!\nÖppettider\nMåndag - Söndag 10:30 - 21:00 Adress\nNya Sätoftavägen 1\n243 34 Höör\nSweden Eddis Grill\nEddis Grill",
         "ocrText": null,
         "postedAt": null
-      }
+      },
+      "stale": true,
+      "staleError": "request to https://eddisgrill.se/ failed, reason: "
     }
   ]
 }
