@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T12:10:55.554Z",
+  "generatedAt": "2026-12-21T18:09:18.486Z",
   "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-20T12:43:46.672Z",
+      "fetchedAt": "2026-12-21T18:07:51.165Z",
       "ok": true,
       "error": null,
       "source": {
@@ -18,17 +18,15 @@
         "url": "https://akersberg.se/mat-dryck/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "LUNCHMENY V. 51 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 14/12 Lunch: Pulled pork, ljummen tomat och bönsalsa, ris, crèmefraiche Vegetarisk: Pulled oumph, ljummen tomat och bönsalsa, ris, crèmefraiche Tisdag 15/12 Lunch: Stekt kalkobröst, rostade rotfrukter, Dijon sås, bacon och lök smul, spenat Vegetarisk: Tortellini med spenat och ricotta, stekta grönsaker, pestosås Onsdag 16/12 Lunch: Ugnsbakad fisk, hummersås, räkor, krossad dillpotatis, bakad gulbeta Vegetarisk: Stekt fetaost, oliver, kapris, ljummen couscoussallad Torsdag 17/12 Lunch: Kalvfärsbiffar, brynt smör, gröna ärtor, rårörda lingon, potatispuré Vegetarisk: Vegetariska Wallenbergare, brynt smör, gröna ärtor, rårörda lingon, potatispuré Fredag 18/12 Lunch: Helstekt kotlett, svampsås, rostad potatis, gröna bönor, svartvinbärsgelé Vegetarisk: Anamma färsbiffar, peppargräddsås, rödlöksmarmelad, potatisstomp Lördag 19/12 Lunch: Parmesan grillad kycklingfilé, rostad tomat sås, gnocchi, basilikaolja, grana padana Vegetarisk: Parmesan grillad aubergine, rostad tomat sås, gnocchi, basilikaolja, grana padana Söndag 20/12 Lunch: Ångad kolja, Sandefjord sås, gröna ärtor, potatis, gurka Vegetarisk: Risoni, svamp, friterad pannoumi, rucola LUNCHMENY V. 52 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 21/12 Lunch: Pytt Bellman, gräddsås, stekt ägg, inlagda rödbetor, persilja, saltgurka Vegetarisk: Vegetarisk Pytt Bellman, gräddsås, stekt ägg, saltgurka, persilja Tisdag 22/12 Lunch: Ste",
+        "text": "LUNCHMENY V. 52 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 21/12 Lunch: Pytt Bellman, gräddsås, stekt ägg, inlagda rödbetor, persilja, saltgurka Vegetarisk: Vegetarisk Pytt Bellman, gräddsås, stekt ägg, saltgurka, persilja Tisdag 22/12 Lunch: Stekt fläsk, löksås, kokt potatis, rårörda lingon, persilja Vegetarisk: Hel bakad blomkål, parmesan, pesto, rostade fröer, picklad rödlök Onsdag 23/12 Lunch: Panko panerad kolja, danskt remouladdåd, gröna ärtor, kokt potatis, citron Vegetarisk: Krämig jordärtskocksoppa, krutonger, fröer Torsdag 24/12 Stängt Fredag 25/12 Stängt Lördag 26/12 Lunch: Ugnsbakad kalkonfilé, rostade rotfrukter, dragongräddsås, svartvinbärsgelé, friterad brysselkål Vegetarisk: Rödbetsfalafel, fetaostcrème, rostade rotfrukter Söndag 27/12 Lunch: Bakad lax, kall romsås, räkor, bakad fänkål, dillpotatis Vegetarisk: Bakad fylld zucchini, örtcrème, friterad potatis A la carte Boka bord Köket öppet måndag &#8211; lördag 16.30 – 20.30. Serveringen har öppet längre. Förrätter Kammussla &#8211; 145 kr Kallrökt kammussla med grönt äpple, lingon och pepparrotsemulsion Lax &#8211; 145 kr Bakad och lättsaltad lax från Skagen med picklad butternutpumpa, forellrom och krämig butternutsås Huvudrätter Anka &#8211; 325 kr Lättstekt ankbröst, stekt palsternacka, palsternackspuré, shimejisvamp och körsbärssmaksatt demi-glace Dagens fisk &#8211; 325 kr Tempererad fisk med stekt brysselkål, rotselleripuré och vitvinssås med brynt smör Kungsmussling- 325 kr Stekt och granglaserad kungsmussling, krämig rotselleripuré och tryffel Desserter Camembert &#8211; 145 kr Camembert från Påverås Gårdsmejeri serverad med ",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "lunch_block_not_found"
+      }
     },
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-21T12:09:33.572Z",
+      "fetchedAt": "2026-12-21T18:07:51.995Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -45,7 +43,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-21T12:09:37.571Z",
+      "fetchedAt": "2026-12-21T18:07:55.972Z",
       "ok": true,
       "error": null,
       "source": {
@@ -65,7 +63,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-21T12:09:40.133Z",
+      "fetchedAt": "2026-12-21T18:07:58.630Z",
       "ok": true,
       "error": null,
       "source": {
@@ -86,7 +84,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-12-21T12:09:55.184Z",
+      "fetchedAt": "2026-12-21T18:08:14.151Z",
       "ok": true,
       "error": null,
       "source": {
@@ -106,7 +104,7 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-21T12:10:35.095Z",
+      "fetchedAt": "2026-12-21T18:09:02.594Z",
       "ok": true,
       "error": null,
       "source": {
@@ -126,7 +124,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-20T12:44:49.371Z",
+      "fetchedAt": "2026-12-21T18:09:03.489Z",
       "ok": true,
       "error": null,
       "source": {
@@ -143,14 +141,12 @@
         "text": "ummer: 123 184 1337\nLunchpaket\nLunch\nMåndag-Fredag\n11.00 – 14.00\nGäller avhämtning & servering.\nTill alla lunchpaket  ingår 33 cl dryck.\nLUNCHPAKET I 125:-\nPizza nr 1–36,\nHamburgertallrik 90 gr,\nFalafeltallrik,\nFalafelrulle,\nKebab m bröd\nPasträtter 1-3\nLUNCHPAKET II 135:-\nPizza nr 37-59,\nVeganpizzor\nKebabrätter\nFalafel de Lux\nPastarätt nr. 4\nA la Carte nr. 1-3\nHamburgertallrik 150 gr.\nI alla våra goda pizzor ingår tomat och ost\nValfri pizza med glutenfri deg + 40 kr\nAlla pizzor kan fås med mozzarella eller ruccola för +14 kr\nEXTRA PÅLÄGG: Kött +40 kr, Övrigt +20 kr\nVår meny",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+      }
     },
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-20T12:44:50.691Z",
+      "fetchedAt": "2026-12-21T18:09:05.576Z",
       "ok": true,
       "error": null,
       "source": {
@@ -167,14 +163,12 @@
         "text": "Avhämtning\nVår meny\nDAGENS LUNCH 1     PRIS: 115KR\nPIZZA 1-9, HALLOUMI, KEBAB I BOX, KYCKLING I BOX, FALAFEL, HAMBURGARE.\nSERVERAS MÅNDAG – FREDAG 11.00 – 14.00\n33 cl läsk, sallad, bdör och kaffe ingår\nDAGENS LUNCH 2     PRIS: 125KR\nPIZZA 10-69, BAKAD POTATIS, SALLAD, A LA CARTÉ, KEBAB, KYCKLING\nSERVERAS MÅNDAG – FREDAG 11.00 – 14.00\n33 cl läsk, sallad, smör och kaffe ingår\nBeställ Avhämtning\nVill du komma i kontakt med oss\nBeställ Avhämtning",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+      }
     },
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-21T12:10:44.507Z",
+      "fetchedAt": "2026-12-21T18:09:06.967Z",
       "ok": true,
       "error": null,
       "source": {
@@ -195,7 +189,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-21T12:10:45.202Z",
+      "fetchedAt": "2026-12-21T18:09:07.679Z",
       "ok": true,
       "error": null,
       "source": {
@@ -216,7 +210,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-21T12:10:46.310Z",
+      "fetchedAt": "2026-12-21T18:09:08.593Z",
       "ok": false,
       "error": "no_pdf_link_found",
       "source": {
@@ -234,7 +228,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-21T12:10:53.323Z",
+      "fetchedAt": "2026-12-21T18:09:15.180Z",
       "ok": true,
       "error": null,
       "source": {
@@ -247,7 +241,7 @@
         "url": "https://hardys.nu/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
+        "text": "Hem - Hardys\nSkip to content\nTel. 0413-242 11\nFredagen den 20 november är det PREMIÄR för\nvåra goda Jultallrikar! Välkomna!",
         "ocrText": null,
         "postedAt": null
       }
@@ -255,7 +249,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-21T12:10:54.534Z",
+      "fetchedAt": "2026-12-21T18:09:17.717Z",
       "ok": true,
       "error": null,
       "source": {
@@ -276,7 +270,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-21T12:10:54.682Z",
+      "fetchedAt": "2026-12-21T18:09:17.895Z",
       "ok": true,
       "error": null,
       "source": {
