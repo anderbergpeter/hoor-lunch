@@ -190,8 +190,9 @@ function statusBadge(r) {
     return el('span', { class: 'badge', title: 'Senaste h\u00e4mtning misslyckades \u2013 visar data fr\u00e5n ' + when }, [dot, 'OK (\u00e4ldre data)']);
   }
   const dot = el('span', { class: 'dot ' + (r.ok ? 'ok' : 'bad') });
-  const label = r.ok ? 'OK' : (r.error || 'fel');
-  return el('span', { class: 'badge', title: label }, [dot, label]);
+  // Short label on the card; the technical error is only in the tooltip.
+  const label = r.ok ? 'OK' : 'Ingen meny';
+  return el('span', { class: 'badge', title: r.ok ? 'OK' : truncate(r.error || 'Okänt fel', 200) }, [dot, label]);
 }
 
 function asLink(url) {
@@ -509,7 +510,7 @@ function pickToday(r, now){
     if ((r.error || '').includes('facebook')) {
       return { today: null, week: null, note: 'Menyn finns bara p\u00e5 Facebook och kan inte h\u00e4mtas automatiskt. Bes\u00f6k restaurangens Facebook-sida.' };
     }
-    return { today: null, week: null, note: r.raw?.note || 'Ingen maskinl\u00e4sbar meny \u00e4nnu' };
+    return { today: null, week: null, note: r.raw?.note || 'Menyn kunde inte h\u00e4mtas just nu \u2013 se restaurangens hemsida' };
   }
 
   const text = normalizeMenuText(r);
