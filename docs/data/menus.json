@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T15:53:34.551Z",
-  "sourcesUpdatedAt": "2026-06-11T12:00:00+02:00",
+  "generatedAt": "2026-12-25T09:06:24.391Z",
+  "sourcesUpdatedAt": "2026-11-25T12:00:00+01:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-24T15:51:52.825Z",
+      "fetchedAt": "2026-12-25T09:04:39.908Z",
       "ok": true,
       "error": null,
       "source": {
@@ -18,7 +18,7 @@
         "url": "https://akersberg.se/mat-dryck/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "LUNCHMENY V. 52 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 21/12 Lunch: Pytt Bellman, gräddsås, stekt ägg, inlagda rödbetor, persilja, saltgurka Vegetarisk: Vegetarisk Pytt Bellman, gräddsås, stekt ägg, saltgurka, persilja Tisdag 22/12 Lunch: Stekt fläsk, löksås, kokt potatis, rårörda lingon, persilja Vegetarisk: Hel bakad blomkål, parmesan, pesto, rostade fröer, picklad rödlök Onsdag 23/12 Lunch: Panko panerad kolja, danskt remouladdåd, gröna ärtor, kokt potatis, citron Vegetarisk: Krämig jordärtskocksoppa, krutonger, fröer Torsdag 24/12 Stängt Fredag 25/12 Stängt Lördag 26/12 Lunch: Ugnsbakad kalkonfilé, rostade rotfrukter, dragongräddsås, svartvinbärsgelé, friterad brysselkål Vegetarisk: Rödbetsfalafel, fetaostcrème, rostade rotfrukter Söndag 27/12 Lunch: Bakad lax, kall romsås, räkor, bakad fänkål, dillpotatis Vegetarisk: Bakad fylld zucchini, örtcrème, friterad potatis LUNCHMENY V. 53 Måndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr Lördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr I lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe. Dagens kaka 55 kr Måndag 28/12 Lunch: Helstekt kotlett, rosmarin och vitvinssås, äpple och senapchutney, rostad örtpotatis Vegetarisk: Friterad panoummi, rostad potatis, vitlöksyoghurt Tisdag 29/12 Lunch: Ugnsbakad kalkonlårfilé, rostade rotfrukter, ratatouille, fetaost, oliver Vegetarisk: Gnocchi med ratatouille, fetaost, oliver Onsdag 30/12 Lunch: Ugnsbakad kolja, örttäcke, kall citron och dillcrème, kokt potatis Vegetarisk: Svamp Frittata med tomat och bönsallad, kall citron och dillcrème Torsdag 31/12 Stängt Fredag 1/1 Stängt",
+        "text": "LUNCHMENY V. 52\nMåndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr\nLördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr\nI lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe.\nDagens kaka 55 kr\nMåndag 21/12\nLunch: Pytt Bellman, gräddsås, stekt ägg, inlagda rödbetor, persilja, saltgurka\nVegetarisk: Vegetarisk Pytt Bellman, gräddsås, stekt ägg, saltgurka, persilja\nTisdag 22/12\nLunch: Stekt fläsk, löksås, kokt potatis, rårörda lingon, persilja\nVegetarisk: Hel bakad blomkål, parmesan, pesto, rostade fröer, picklad rödlök\nOnsdag 23/12\nLunch: Panko panerad kolja, danskt remouladdåd, gröna ärtor, kokt potatis, citron\nVegetarisk: Krämig jordärtskocksoppa, krutonger, fröer\nTorsdag 24/12\nStängt\nFredag 25/12\nStängt\nLördag 26/12\nLunch: Ugnsbakad kalkonfilé, rostade rotfrukter, dragongräddsås, svartvinbärsgelé, friterad brysselkål\nVegetarisk: Rödbetsfalafel, fetaostcrème, rostade rotfrukter\nSöndag 27/12\nLunch: Bakad lax, kall romsås, räkor, bakad fänkål, dillpotatis\nVegetarisk: Bakad fylld zucchini, örtcrème, friterad potatis",
         "ocrText": null,
         "postedAt": null
       }
@@ -26,18 +26,20 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-24T15:51:53.689Z",
+      "fetchedAt": "2026-12-25T09:04:40.690Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
         "type": "ralsen-html",
-        "url": "https://www.caferalsen.se/var-meny/"
+        "url": "https://www.caferalsen.se/var-meny/",
+        "failNote": "Hemsidan caferalsen.se ligger nere (borttagen hos webbhotellet) – dagens rätt kan inte hämtas just nu"
       },
       "week": null,
       "raw": {
         "ok": false,
         "error": "page_fetch_failed:404",
-        "url": "https://www.caferalsen.se/var-meny/"
+        "url": "https://www.caferalsen.se/var-meny/",
+        "note": "Hemsidan caferalsen.se ligger nere (borttagen hos webbhotellet) – dagens rätt kan inte hämtas just nu"
       }
     },
     {
@@ -65,7 +67,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-24T15:52:08.333Z",
+      "fetchedAt": "2026-12-25T09:04:55.299Z",
       "ok": true,
       "error": null,
       "source": {
@@ -106,17 +108,19 @@
         "postedAt": "2026-12-04T07:33:29.000Z"
       },
       "stale": true,
-      "staleError": "apify_no_lunch_post_found: ocr https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
+      "staleError": "apify_no_lunch_post_found: ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
     },
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-24T11:50:14.701Z",
+      "fetchedAt": "2026-12-25T09:06:04.036Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "kreta-html",
-        "url": "https://pizzeriakreta.se/meny/"
+        "url": "https://pizzeriakreta.se/meny/",
+        "staleMaxAgeDays": 60,
+        "failNote": "Hemsidan pizzeriakreta.se är tillfälligt avstängd hos webbhotellet"
       },
       "week": null,
       "raw": {
@@ -126,21 +130,20 @@
         "text": "Lunch erbjudande\nLunch erbjudande 1+2\nValfri dricka, bröd, smör och kaffe ingår.\nServeras mån-fre 11:00 - 14:00.\nVi tar emot stora beställningar från företag eller privata fester. Pris enligt överenskommelse.\nPommestallrik..............................50:-\nLunch erbjudande 1. 115:-\nPizza 01-14\nHamburgertallrik 90 gr\nFalafelrulle\nFalafeltallrik\nKebab i bröd\nLunch erbjudande 2. 115:-\nPizza 15-80\nKebab\nSallader\nFalafel\nBakad potatis\nA la carte (ej fläskfilé)\nStudentrabatt med studentkort!\nVår meny\nA la carte\n01.\nGrillbiff\n120:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\n02.\nSchnitzel\n120:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\n03.\nRödspätta\n120:-\nstekt potatis eller pommes, mix sallad, remouladesås\n04.\nKycklingfilé\n120:-\nstekt potatis eller pommes, mix sallad, remouladesås\n05.\nFläskfilé\n138:-\nstekt potatis eller pommes, mix sallad, bearnaisesås\nSallader\nVi serverar nybakat bröd till alla sallader\n01.\nKebabsallad\n110:-\nkebabkött, sallad, tomat, gurka, lök, majs, feferoni, valfri sås\n02.\nRäksallad\n110:-\nräkor, sallad, tomat, gurka, lök, majs, citron, valfri sås\n03.\nKycklingsallad\n110:-\nkyckling, sallad, tomat, gurka, lök, majs, valfri sås\n04.\nTonfis",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "request to https://pizzeriakreta.se/meny/ failed, reason: "
+      }
     },
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-24T15:53:16.809Z",
+      "fetchedAt": "2026-12-25T09:06:04.591Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "wp-api",
         "url": "https://hoor.pizzeriavikingen.se/wp-json/wp/v2/pages",
         "slug": "meny",
-        "pageUrl": "https://hoor.pizzeriavikingen.se/"
+        "pageUrl": "https://hoor.pizzeriavikingen.se/",
+        "staleMaxAgeDays": 14
       },
       "week": null,
       "raw": {
@@ -155,14 +158,15 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-24T15:53:18.481Z",
+      "fetchedAt": "2026-12-25T09:06:06.917Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "wp-api",
         "url": "https://xn--mrtenpizzeria-pfb.se/wp-json/wp/v2/pages",
         "slug": "home",
-        "pageUrl": "https://xn--mrtenpizzeria-pfb.se/"
+        "pageUrl": "https://xn--mrtenpizzeria-pfb.se/",
+        "staleMaxAgeDays": 14
       },
       "week": null,
       "raw": {
@@ -177,13 +181,14 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-24T15:53:19.853Z",
+      "fetchedAt": "2026-12-25T09:06:10.541Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "eatsmart-api",
         "restaurantUid": "ee482b23-e912-48f4-9abf-046f90d12d55",
-        "pageUrl": "https://frostapizzeria.com/"
+        "pageUrl": "https://frostapizzeria.com/",
+        "staleMaxAgeDays": 14
       },
       "week": null,
       "raw": {
@@ -198,13 +203,14 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-24T15:53:20.855Z",
+      "fetchedAt": "2026-12-25T09:06:11.050Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "generic-html",
         "url": "https://onuma.se/",
-        "note": "Helmenyn (ingen separat lunch)"
+        "note": "Helmenyn (ingen separat lunch)",
+        "staleMaxAgeDays": 14
       },
       "week": null,
       "raw": {
@@ -219,38 +225,41 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-24T15:53:21.542Z",
+      "fetchedAt": "2026-12-25T09:06:11.790Z",
       "ok": false,
-      "error": "no_pdf_link_found",
+      "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_52_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_52_SE.pdf: http 404",
       "source": {
         "type": "elisefarm-pdf",
-        "url": "https://elisefarm.se/restaurang/",
-        "pageUrl": "https://elisefarm.se/restaurang/"
+        "url": "https://elisefarm.se/boka-bord/",
+        "pageUrl": "https://elisefarm.se/boka-bord/"
       },
       "week": null,
       "raw": {
         "ok": false,
-        "error": "no_pdf_link_found",
-        "url": "https://elisefarm.se/restaurang/"
+        "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_52_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_52_SE.pdf: http 404",
+        "url": "https://elisefarm.se/boka-bord/",
+        "note": null
       }
     },
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-24T15:53:27.985Z",
+      "fetchedAt": "2026-12-25T09:06:22.341Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "generic-html",
         "url": "https://hardys.nu/",
-        "note": "Gatukök med husman"
+        "note": "Gatukök med husman (fast meny, ej dagsrätt)",
+        "pageUrl": "https://hardys.nu/hemlagade-favoriter/",
+        "staticText": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)"
       },
       "week": null,
       "raw": {
         "url": "https://hardys.nu/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Hem - Hardys\nSkip to content\nTel. 0413-242 11\nFredagen den 20 november är det PREMIÄR för\nvåra goda Jultallrikar! Välkomna!",
+        "text": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)\n\nFrån hemsidan just nu:\nHem - Hardys\nSkip to content\nTel. 0413-242 11\nFredagen den 20 november är det PREMIÄR för\nvåra goda Jultallrikar! Välkomna!",
         "ocrText": null,
         "postedAt": null
       }
@@ -258,7 +267,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-24T15:53:30.470Z",
+      "fetchedAt": "2026-12-25T09:06:23.847Z",
       "ok": true,
       "error": null,
       "source": {
@@ -271,7 +280,7 @@
         "url": "https://www.matokaka.se/meny-1",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Meny | Matokaka\ntop of page Meny\nTack för denna säsongen.\nVi öppnar igen 15 mars 2027.\n&Ouml;nskas catering vänligen kontakta oss på\ninfo@matokaka.se\nR estaurangen är stängt för säsongen\n​\n​\n​\n​\nbottom of page",
+        "text": "Meny | Matokaka\ntop of page\nMeny\nTack för denna säsongen.\nVi öppnar igen 15 mars 2027.\nÖnskas catering vänligen kontakta oss på\ninfo@matokaka.se\nR estaurangen är stängt för säsongen\nbottom of page",
         "ocrText": null,
         "postedAt": null
       }
@@ -279,25 +288,24 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-24T11:50:27.396Z",
+      "fetchedAt": "2026-12-25T09:06:24.001Z",
       "ok": true,
       "error": null,
       "source": {
         "type": "generic-html",
         "url": "https://eddisgrill.se/",
-        "note": "Gatukök, meny via TrueOrder"
+        "note": "Gatukök, meny via TrueOrder",
+        "staleMaxAgeDays": 14
       },
       "week": null,
       "raw": {
         "url": "https://eddisgrill.se/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Eddis Grill Hem Meny\nTakeaway\nOm oss\nKontakt\nEddis Grill\nEddis Grill\nBeställ Online Smakrika Snabbmatsrätter hos Eddis Grill i Höör!\nÖppet Alla Dagar 10:30 - 21:00\nSe menyn Eddi's: Din destination för äkta svensk snabbmat i hjärtat av Skåne\nVälkommen till Eddis, en älskad destination i Höör sedan 1988 för äkta, välsmakande svensk snabbmat. Hos oss är kvaliteten alltid i fokus, oavsett om du väljer en klassisk rätt eller något nytt och spännande.Vi startade med en enkel vision att leverera högkvalitativ snabbmat, och det har gjort oss till en central del av Höör. Vårt engagemang för vänligt bemötande och god mat har gjort oss till en favorit bland både lokalbefolkning och besökare.Eddis är mer än en restaurang; det är en samlingsplats för gemenskap och goda minnen. Vi ser fram emot att välkomna dig till Eddis.\nKONTAKTA OSS\n0413-23922 Längtar du efter mumsig snabbmat? Ring Eddis Grill för att beställa din favorit idag. Ät på plats eller ta med hem - vi har det du behöver. Ring nu och njut av en smakrik måltid!\nÖppettider\nMåndag - Söndag 10:30 - 21:00 Adress\nNya Sätoftavägen 1\n243 34 Höör\nSweden Eddis Grill\nEddis Grill",
+        "text": "Eddis Grill Hem\nMeny\nTakeaway\nOm oss\nKontakt\nEddis Grill\nEddis Grill\nBeställ Online\nSmakrika Snabbmatsrätter hos Eddis Grill i Höör!\nÖppet Alla Dagar 10:30 - 21:00\nSe menyn\nEddi's: Din destination för äkta svensk snabbmat i hjärtat av Skåne\nVälkommen till Eddis, en älskad destination i Höör sedan 1988 för äkta, välsmakande svensk snabbmat. Hos oss är kvaliteten alltid i fokus, oavsett om du väljer en klassisk rätt eller något nytt och spännande.Vi startade med en enkel vision att leverera högkvalitativ snabbmat, och det har gjort oss till en central del av Höör. Vårt engagemang för vänligt bemötande och god mat har gjort oss till en favorit bland både lokalbefolkning och besökare.Eddis är mer än en restaurang; det är en samlingsplats för gemenskap och goda minnen. Vi ser fram emot att välkomna dig till Eddis.\nKONTAKTA OSS\n0413-23922\nLängtar du efter mumsig snabbmat? Ring Eddis Grill för att beställa din favorit idag. Ät på plats eller ta med hem - vi har det du behöver. Ring nu och njut av en smakrik måltid!\nÖppettider\nMåndag - Söndag\n10:30 - 21:00\nAdress\nNya Sätoftavägen 1\n243 34 Höör\nSweden\nEddis Grill\nEddis Grill",
         "ocrText": null,
         "postedAt": null
-      },
-      "stale": true,
-      "staleError": "request to https://eddisgrill.se/ failed, reason: "
+      }
     }
   ]
 }
