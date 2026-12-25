@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T09:06:24.391Z",
+  "generatedAt": "2026-12-25T09:38:46.016Z",
   "sourcesUpdatedAt": "2026-11-25T12:00:00+01:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-25T09:04:39.908Z",
+      "fetchedAt": "2026-12-25T09:37:14.390Z",
       "ok": true,
       "error": null,
       "source": {
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-25T09:04:40.690Z",
+      "fetchedAt": "2026-12-25T09:37:15.281Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -62,12 +62,12 @@
         "postedAt": null
       },
       "stale": true,
-      "staleError": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no weekday text (0 chars) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no weekday text (0 chars) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no weekday text (226 chars)"
+      "staleError": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)"
     },
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-25T09:04:55.299Z",
+      "fetchedAt": "2026-12-25T09:37:30.018Z",
       "ok": true,
       "error": null,
       "source": {
@@ -108,12 +108,12 @@
         "postedAt": "2026-12-04T07:33:29.000Z"
       },
       "stale": true,
-      "staleError": "apify_no_lunch_post_found: ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
+      "staleError": "apify_no_lunch_post_found: ocr https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
     },
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-25T09:06:04.036Z",
+      "fetchedAt": "2026-12-25T09:38:27.707Z",
       "ok": true,
       "error": null,
       "source": {
@@ -135,7 +135,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-25T09:06:04.591Z",
+      "fetchedAt": "2026-12-25T09:38:28.315Z",
       "ok": true,
       "error": null,
       "source": {
@@ -158,7 +158,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-25T09:06:06.917Z",
+      "fetchedAt": "2026-12-25T09:38:29.683Z",
       "ok": true,
       "error": null,
       "source": {
@@ -181,7 +181,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-25T09:06:10.541Z",
+      "fetchedAt": "2026-12-25T09:38:30.687Z",
       "ok": true,
       "error": null,
       "source": {
@@ -203,7 +203,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-25T09:06:11.050Z",
+      "fetchedAt": "2026-12-25T09:38:31.114Z",
       "ok": true,
       "error": null,
       "source": {
@@ -225,7 +225,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-25T09:06:11.790Z",
+      "fetchedAt": "2026-12-25T09:38:31.957Z",
       "ok": false,
       "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_52_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_52_SE.pdf: http 404",
       "source": {
@@ -237,14 +237,14 @@
       "raw": {
         "ok": false,
         "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_52_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_52_SE.pdf: http 404",
-        "url": "https://elisefarm.se/boka-bord/",
-        "note": null
+        "note": "Ingen lunchmeny publicerad på hemsidan just nu",
+        "url": "https://elisefarm.se/boka-bord/"
       }
     },
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-25T09:06:22.341Z",
+      "fetchedAt": "2026-12-25T09:38:43.819Z",
       "ok": true,
       "error": null,
       "source": {
@@ -267,7 +267,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-25T09:06:23.847Z",
+      "fetchedAt": "2026-12-25T09:38:45.249Z",
       "ok": true,
       "error": null,
       "source": {
@@ -288,7 +288,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-25T09:06:24.001Z",
+      "fetchedAt": "2026-12-25T09:38:45.497Z",
       "ok": true,
       "error": null,
       "source": {
