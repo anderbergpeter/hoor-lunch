@@ -102,7 +102,7 @@ function adapterFor(p) {
       return () => fetchElisefarmMenu({ url: p.source.url });
     case 'generic-html':
     case 'wix-site':
-      return () => fetchGenericMenu({ url: p.source.url });
+      return () => fetchGenericMenu({ url: p.source.url, staticText: p.source.staticText });
     default:
       return null;
   }
@@ -167,7 +167,10 @@ async function buildMenus(sources, previous) {
     // Failure: fall back to the previous successful result if it is recent enough.
     const prev = prevById.get(p.id);
     const prevAge = prev?.fetchedAt ? Date.now() - new Date(prev.fetchedAt).getTime() : Infinity;
-    if (prev?.ok && !prev.linkOnly && prevAge < STALE_MAX_AGE_MS) {
+    // Fixed menus (pizzerias etc.) don't go out of date in a few days – sources can
+    // opt in to a longer reuse window with "staleMaxAgeDays".
+    const maxAge = p.source.staleMaxAgeDays ? p.source.staleMaxAgeDays * 24 * 60 * 60 * 1000 : STALE_MAX_AGE_MS;
+    if (prev?.ok && !prev.linkOnly && prevAge < maxAge) {
       console.warn(`  ${p.id}: fetch failed (${out?.error}), reusing previous result from ${prev.fetchedAt}`);
       results.push({ ...prev, source: p.source || prev.source, stale: true, staleError: out?.error || null });
       continue;
@@ -185,7 +188,12 @@ async function buildMenus(sources, previous) {
       continue;
     }
 
-    results.push({ ...base, ok: false, error: out?.error || 'unknown_failure', raw: out || null });
+    results.push({
+      ...base,
+      ok: false,
+      error: out?.error || 'unknown_failure',
+      raw: { ...(out || {}), note: p.source.failNote || null }
+    });
   }
   return results;
 }

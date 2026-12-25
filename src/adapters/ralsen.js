@@ -1,4 +1,4 @@
-import fetch from 'node-fetch';
+import { fetchWithTimeout as fetch } from '../lib/web.js';
 
 function stripTagsKeepLines(html) {
   const withBreaks = html
@@ -48,7 +48,6 @@ function extractDagensRatt(text) {
 
 export async function fetchRalsenMenu({ url = 'https://www.caferalsen.se/var-meny/' } = {}) {
   const res = await fetch(url, {
-    headers: { 'user-agent': 'hoor-lunch/0.0.1 (+local)' }
   });
   if (!res.ok) return { ok: false, error: `page_fetch_failed:${res.status}`, url };
   const html = await res.text();

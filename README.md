@@ -14,6 +14,14 @@ Live: https://anderbergpeter.github.io/hoor-lunch/
 - If a fetch still fails, the previous successful result is reused for up to 4 days and marked `stale` (shown as "OK (äldre data)" on the site).
 - Restaurants whose menus can't be machine-read (e.g. Facebook-only) use source type `link-only` and are always shown with a link instead of an error.
 
+- Fixed menus can set `staleMaxAgeDays` on their source to be reused longer than 4 days; `failNote` is the text shown on the card when a source fails; `staticText` (generic adapter) is a hand-maintained fixed menu for places that only publish it as an image.
+
+### Stiftsgården Åkersberg
+The page lists several weeks at once ("LUNCHMENY V. 47", "LUNCHMENY V. 48"). The adapter parses every week block and returns the one containing today's date (Europe/Stockholm) – not a fixed window from the first match.
+
+### Elisefarm
+Weekly lunch PDF (`Lunch_<week>_SE.pdf`). The adapter searches several pages for it and finally guesses the upload URL from the week number.
+
 ### Höörs Gästis
 The weekly menu is an uploaded PDF in WordPress. The adapter derives the original PDF URL from the page's thumbnail (`...-pdf-300x300.jpg` → `....pdf`) and extracts its embedded text directly. OCR of the full-size image is only a fallback.
 

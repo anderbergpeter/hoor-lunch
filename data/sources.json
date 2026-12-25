@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-11T12:00:00+02:00",
+  "updatedAt": "2026-11-25T12:00:00+01:00",
   "radiusKm": 5,
   "center": {
     "name": "Höör, Sweden"
@@ -20,7 +20,8 @@
       "address": "Järnvägsgatan 1, Höör",
       "source": {
         "type": "ralsen-html",
-        "url": "https://www.caferalsen.se/var-meny/"
+        "url": "https://www.caferalsen.se/var-meny/",
+        "failNote": "Hemsidan caferalsen.se ligger nere (borttagen hos webbhotellet) – dagens rätt kan inte hämtas just nu"
       }
     },
     {
@@ -63,7 +64,9 @@
       "address": "Södra Torggatan 1, Höör",
       "source": {
         "type": "kreta-html",
-        "url": "https://pizzeriakreta.se/meny/"
+        "url": "https://pizzeriakreta.se/meny/",
+        "staleMaxAgeDays": 60,
+        "failNote": "Hemsidan pizzeriakreta.se är tillfälligt avstängd hos webbhotellet"
       }
     },
     {
@@ -74,7 +77,8 @@
         "type": "wp-api",
         "url": "https://hoor.pizzeriavikingen.se/wp-json/wp/v2/pages",
         "slug": "meny",
-        "pageUrl": "https://hoor.pizzeriavikingen.se/"
+        "pageUrl": "https://hoor.pizzeriavikingen.se/",
+        "staleMaxAgeDays": 14
       }
     },
     {
@@ -85,7 +89,8 @@
         "type": "wp-api",
         "url": "https://xn--mrtenpizzeria-pfb.se/wp-json/wp/v2/pages",
         "slug": "home",
-        "pageUrl": "https://xn--mrtenpizzeria-pfb.se/"
+        "pageUrl": "https://xn--mrtenpizzeria-pfb.se/",
+        "staleMaxAgeDays": 14
       }
     },
     {
@@ -95,7 +100,8 @@
       "source": {
         "type": "eatsmart-api",
         "restaurantUid": "ee482b23-e912-48f4-9abf-046f90d12d55",
-        "pageUrl": "https://frostapizzeria.com/"
+        "pageUrl": "https://frostapizzeria.com/",
+        "staleMaxAgeDays": 14
       }
     },
     {
@@ -105,7 +111,8 @@
       "source": {
         "type": "generic-html",
         "url": "https://onuma.se/",
-        "note": "Helmenyn (ingen separat lunch)"
+        "note": "Helmenyn (ingen separat lunch)",
+        "staleMaxAgeDays": 14
       }
     },
     {
@@ -114,8 +121,8 @@
       "address": "Elisefarm, Höör",
       "source": {
         "type": "elisefarm-pdf",
-        "url": "https://elisefarm.se/restaurang/",
-        "pageUrl": "https://elisefarm.se/restaurang/"
+        "url": "https://elisefarm.se/boka-bord/",
+        "pageUrl": "https://elisefarm.se/boka-bord/"
       }
     },
     {
@@ -125,7 +132,9 @@
       "source": {
         "type": "generic-html",
         "url": "https://hardys.nu/",
-        "note": "Gatukök med husman"
+        "note": "Gatukök med husman (fast meny, ej dagsrätt)",
+        "pageUrl": "https://hardys.nu/hemlagade-favoriter/",
+        "staticText": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)"
       }
     },
     {
@@ -201,7 +210,8 @@
       "source": {
         "type": "generic-html",
         "url": "https://eddisgrill.se/",
-        "note": "Gatukök, meny via TrueOrder"
+        "note": "Gatukök, meny via TrueOrder",
+        "staleMaxAgeDays": 14
       }
     }
   ]

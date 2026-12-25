@@ -1,11 +1,10 @@
-import fetch from 'node-fetch';
+import { fetchWithTimeout as fetch } from '../lib/web.js';
 
 export async function fetchEatsmartMenu({ restaurantUid }) {
   try {
     const url = `https://www.eatsmart.se/api/restaurant/${restaurantUid}/menu`;
     const res = await fetch(url, {
       headers: {
-        'user-agent': 'hoor-lunch/0.1 (+local)',
         'accept': 'application/json'
       }
     });
