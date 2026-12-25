@@ -641,6 +641,14 @@ function pickToday(r, now){
 }
 
 
+// "Stängt" listed under a day is not a dish: no IDAG badge, score or top placement.
+function handleClosedDay(picked){
+  const first = (picked.today || '').split('\n')[0].trim().replace(/^(dagens\s+)?lunch\s*:\s*/i, '');
+  if (!/^((vi|restaurangen)\s+(har|är)\s+)?stängt(?![a-zåäö])/i.test(first) || first.length > 80) return picked;
+  const note = /^(vi har |restaurangen (har|är) )?stängt[\s.!]*$/i.test(first) ? 'Stängt idag' : first;
+  return { ...picked, today: null, note };
+}
+
 function render(results, q='') {
   const root = document.getElementById('content');
   root.innerHTML = '';
@@ -653,7 +661,7 @@ function render(results, q='') {
 
   // Pre-compute today's dish and score, then sort
   const enriched = filtered.map(r => {
-    const picked = pickToday(r, now);
+    const picked = handleClosedDay(pickToday(r, now));
     const hasToday = Boolean(picked.today);
     const todayLines = (picked.today || '').split(String.fromCharCode(10)).map(s=>s.trim()).filter(Boolean);
     const scored = todayLines.map(line => ({ line, ...blueprintScoreLine(line) })).filter(x => x.score != null);
