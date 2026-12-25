@@ -1,4 +1,4 @@
-import fetch from 'node-fetch';
+import { fetchWithTimeout as fetch } from '../lib/web.js';
 
 function stripTags(html) {
   // Remove Divi/WP shortcodes like [et_pb_*, ...]
@@ -42,7 +42,6 @@ export async function fetchWpApiMenu({ url, slug = 'meny' }) {
   try {
     const apiUrl = `${url}?per_page=50&_fields=slug,title,content`;
     const res = await fetch(apiUrl, {
-      headers: { 'user-agent': 'hoor-lunch/0.1 (+local)' }
     });
     if (!res.ok) return { ok: false, error: `wp_api_failed:${res.status}`, url };
     const pages = await res.json();

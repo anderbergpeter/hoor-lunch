@@ -436,6 +436,16 @@ function parseMatokaka(text){
 
 function parseElisefarm(text){
   var dayNames = ['MÅNDAG','TISDAG','ONSDAG','TORSDAG','FREDAG','LÖRDAG','SÖNDAG'];
+  // Structured format from the fetcher: one "Måndag: <rätt>" line per day.
+  var lineRe = /^(Måndag|Tisdag|Onsdag|Torsdag|Fredag|Lördag|Söndag|Veckans vegetariska)\s*:\s*(.+)$/gim;
+  var structured = {};
+  var lm;
+  while ((lm = lineRe.exec(text))) {
+    var k = lm[1].toUpperCase();
+    structured[k === 'VECKANS VEGETARISKA' ? 'VEG' : k] = lm[2].trim();
+  }
+  if (Object.keys(structured).length >= 3) return structured;
+  // Older raw PDF text: fragments separated by double spaces.
   var lines = text.split(/  +/).map(function(l){return l.trim();}).filter(Boolean);
   var out = {};
   var currentDay = null;
@@ -533,7 +543,8 @@ function pickToday(r, now){
     var parsed = parseElisefarm(text);
     if (parsed) {
       var todayDish = wdUpper ? parsed[wdUpper] : null;
-      var vegDish = parsed['VEG'] || null;
+      var elWeekend = (wdUpper === 'LÖRDAG' || wdUpper === 'SÖNDAG');
+      var vegDish = elWeekend ? null : (parsed['VEG'] || null);
       var todayFull = todayDish ? [todayDish, vegDish ? 'Veg: ' + vegDish : null].filter(Boolean).join(String.fromCharCode(10)) : null;
       var weekParts = [];
       var keys = Object.keys(parsed);

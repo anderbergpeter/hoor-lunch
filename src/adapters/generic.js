@@ -1,38 +1,15 @@
-import fetch from 'node-fetch';
+import { fetchWithTimeout, htmlToText } from '../lib/web.js';
 
-function stripTags(html) {
-  return html
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<nav[\s\S]*?<\/nav>/gi, ' ')
-    .replace(/<footer[\s\S]*?<\/footer>/gi, ' ')
-    .replace(/<br\s*\/?\s*>/gi, '\n')
-    .replace(/<\/p>/gi, '\n')
-    .replace(/<\/li>/gi, '\n')
-    .replace(/<\/h\d>/gi, '\n')
-    .replace(/<\/tr>/gi, '\n')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&ouml;/g, 'ö')
-    .replace(/&auml;/g, 'ä')
-    .replace(/&aring;/g, 'å')
-    .replace(/&#8211;/g, '–')
-    .replace(/&#8217;/g, "'")
-    .replace(/\s+\n/g, '\n')
-    .replace(/\n\s+/g, '\n')
-    .replace(/[ \t]{2,}/g, ' ')
-    .trim();
-}
-
-export async function fetchGenericMenu({ url }) {
+// Generic "grab the menu-looking part of a page" adapter.
+// `staticText` (from sources.json) is a hand-maintained fixed menu that is shown
+// together with whatever the page currently says – for places whose menu only
+// exists as an image, where the page itself just carries news/opening info.
+export async function fetchGenericMenu({ url, staticText }) {
   try {
-    const res = await fetch(url, {
-      headers: { 'user-agent': 'hoor-lunch/0.1 (+local)' }
-    });
+    const res = await fetchWithTimeout(url);
     if (!res.ok) return { ok: false, error: `page_fetch_failed:${res.status}`, url };
     const html = await res.text();
-    const text = stripTags(html);
+    const text = htmlToText(html, { dropNavAndFooter: true });
 
     // Try to find lunch/meny section
     const lower = text.toLowerCase();
@@ -45,12 +22,18 @@ export async function fetchGenericMenu({ url }) {
       block = text.slice(0, 2000).trim();
     }
 
+    if (staticText) {
+      const news = block && block.length >= 20 ? `\n\nFrån hemsidan just nu:\n${block.slice(0, 600)}` : '';
+      return { ok: true, url, text: staticText.trim() + news };
+    }
+
     if (!block || block.length < 20) {
       return { ok: false, error: 'no_content_found', url };
     }
 
     return { ok: true, url, text: block };
   } catch (err) {
+    if (staticText) return { ok: true, url, text: staticText.trim() };
     return { ok: false, error: err?.message || String(err), url };
   }
 }

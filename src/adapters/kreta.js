@@ -1,4 +1,4 @@
-import fetch from 'node-fetch';
+import { fetchWithTimeout as fetch } from '../lib/web.js';
 
 function stripTags(html) {
   return html
@@ -31,7 +31,6 @@ function extractLunch(text) {
 export async function fetchKretaMenu({ url = 'https://pizzeriakreta.se/meny/' } = {}) {
   try {
     const res = await fetch(url, {
-      headers: { 'user-agent': 'hoor-lunch/0.1 (+local)' }
     });
     if (!res.ok) return { ok: false, error: `page_fetch_failed:${res.status}`, url };
     const html = await res.text();

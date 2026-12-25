@@ -61,6 +61,18 @@ export function pickLunchTextPost(items) {
   return null;
 }
 
+// Is an OCR:ed photo a lunch menu? Opening-hours posters ("Öppettider över julen ...
+// Söndagen 27 dec") mention weekdays too, so a single weekday is not enough.
+// Exported for tests.
+export function looksLikeMenuImage(ocr, caption = '') {
+  if (!ocr || ocr.length <= 40) return false;
+  const both = `${caption}\n${ocr}`;
+  const days = new Set((ocr.toLowerCase().match(/(måndag|tisdag|onsdag|torsdag|fredag|lördag|söndag)/g) || [])).size;
+  const hoursPost = /([öo]ppettider|[öo]ppet\s*tider|st[äa]ngt|julafton|juldagen|annandag|midsommar|nyår)/i.test(both);
+  if (hoursPost && !MENU_RE.test(both)) return false;
+  return LUNCH_RE.test(ocr) || LUNCH_RE.test(caption) || days >= 2 || (DAY_RE.test(ocr) && !hoursPost);
+}
+
 const OCR_TIMEOUT_MS = 60_000;
 
 // Download the image ourselves so we can verify it really is an image before
@@ -164,7 +176,7 @@ export async function fetchFacebookApifyMenu({ pageUrl, scrapeUrl, token = proce
     for (const img of imgs) {
       try {
         const ocr = await ocrImage(img);
-        if (ocr.length > 40 && (LUNCH_RE.test(ocr) || DAY_RE.test(ocr) || LUNCH_RE.test(caption))) {
+        if (looksLikeMenuImage(ocr, caption)) {
           const combined = [caption, ocr].filter(Boolean).join('\n\n');
           return {
             ok: true,
