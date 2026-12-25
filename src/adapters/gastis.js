@@ -18,6 +18,17 @@ function isoWeek(date = new Date()) {
   return Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
 }
 
+// Number of weekdays with an actual dish. Failed OCR still finds the bold day names
+// but leaves fragments like "FREDAG: j;" after them. Exported for tests.
+export function countReadableDays(text) {
+  const days = new Set();
+  for (const m of text.matchAll(/^\s*(MÅNDAG|TISDAG|ONSDAG|TORSDAG|FREDAG|LÖRDAG|SÖNDAG)[^:\n]*:[ \t]*(.+)$/gim)) {
+    const dish = m[2];
+    if (/[a-zåäöéè]{5,}/i.test(dish) || (dish.match(/[a-zåäöéè]{3,}/gi) || []).length >= 2) days.add(m[1].toUpperCase());
+  }
+  return days.size;
+}
+
 function dedupe(arr) {
   return [...new Set(arr)];
 }
@@ -128,15 +139,15 @@ export async function fetchGastisMenu({ pageUrl = 'https://hoorsgastis.se/restau
   for (const imageUrl of imageUrls.slice(0, 3)) {
     try {
       const text = await ocrImage(imageUrl);
-      if (text.length > 50 && WEEKDAY_RE.test(text)) {
-        const dayHits = (text.match(/(MÅNDAG|TISDAG|ONSDAG|TORSDAG|FREDAG|LÖRDAG|SÖNDAG)\s*:/gi) || []).length;
+      const dayHits = countReadableDays(text);
+      if (dayHits >= 2) {
         if (!bestOcr || dayHits > bestOcr.dayHits) {
           bestOcr = { imageUrl, text, dayHits };
         }
         // A menu with 4+ recognized day headers is good enough – stop early.
         if (dayHits >= 4) break;
       } else {
-        attempts.push(`ocr ${imageUrl}: no weekday text (${text.length} chars)`);
+        attempts.push(`ocr ${imageUrl}: no readable menu (${text.length} chars, ${dayHits} days)`);
       }
     } catch (err) {
       attempts.push(`ocr ${imageUrl}: ${err?.message || err}`);

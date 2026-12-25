@@ -347,16 +347,29 @@ function parseAkersberg(text){
   return out;
 }
 
+function isoWeek(utcDate){
+  const d = new Date(utcDate.getTime());
+  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7)); // Thursday decides the week
+  return Math.ceil(((d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 86400000 + 1) / 7);
+}
+
+function isReadableDish(s){
+  // Failed OCR leaves fragments like "j;" or "ELI 3" – a dish has real words.
+  return /[a-zåäöéè]{5,}/i.test(s) || (s.match(/[a-zåäöéè]{3,}/gi) || []).length >= 2;
+}
+
 function parseGastis(text){
   // OCR style: "TORSDAG: ..." and a separate "VEG." line.
-  const dayRe = /^(MÅNDAG|TISDAG|ONSDAG|TORSDAG|FREDAG|LÖRDAG|SÖNDAG)\s*:\s*(.+)$/gmi;
+  const dayRe = /^(MÅNDAG|TISDAG|ONSDAG|TORSDAG|FREDAG|LÖRDAG|SÖNDAG)[ \t]*:[ \t]*(.+)$/gmi;
   const out = {};
   let m;
   while ((m = dayRe.exec(text))){
-    out[m[1].toUpperCase()] = m[2].trim();
+    if (isReadableDish(m[2])) out[m[1].toUpperCase()] = m[2].trim();
   }
-  const veg = (text.match(/\bVEG\.?\s*[:.]?\s*(.+)$/im) || [])[1]?.trim();
-  return Object.keys(out).length ? { days: out, veg } : null;
+  const vegRaw = (text.match(/\bVEG\.?[ \t]*[:.]?[ \t]*(.+)$/im) || [])[1]?.trim();
+  const veg = vegRaw && isReadableDish(vegRaw) ? vegRaw : null;
+  const week = Number((text.match(/\bLUNCH\s*v(?:ecka)?\.?\s*(\d{1,2})\b/i) || [])[1]) || null;
+  return { days: out, veg, week };
 }
 
 function parseRalsen(text){
@@ -518,13 +531,24 @@ function pickToday(r, now){
 
   if (sourceType.includes('gastis')){
     const parsed = parseGastis(text);
-    if (!parsed) return { today: null, week: text, note: null };
-    const todayMain = wdUpper ? parsed.days[wdUpper] : null;
+    const thisWeek = isoWeek(now.date);
+    const wrongWeek = parsed.week && parsed.week !== thisWeek;
+    if (!Object.keys(parsed.days).length) {
+      return {
+        today: null,
+        week: 'Menyn gick inte att läsa av. Se restaurangens hemsida.',
+        note: wrongWeek ? 'Menyn för v. ' + thisWeek + ' saknas (senast hämtad: v. ' + parsed.week + ')' : 'Menyn gick inte att läsa av – se restaurangens hemsida'
+      };
+    }
+    const todayMain = wdUpper && !wrongWeek ? parsed.days[wdUpper] : null;
     const today = todayMain ? [todayMain, parsed.veg ? 'Veg: '+parsed.veg : null].filter(Boolean).join('\n') : null;
     const week = Object.entries(parsed.days)
       .map(([k,v]) => k[0] + k.slice(1).toLowerCase() + ': ' + v)
       .join('\n');
-    return { today, week, note: todayMain ? null : 'Ingen lunch serveras idag' };
+    const note = wrongWeek
+      ? 'Menyn för v. ' + thisWeek + ' saknas (senast hämtad: v. ' + parsed.week + ')'
+      : 'Ingen lunch hittad för idag';
+    return { today, week: parsed.week ? 'Vecka ' + parsed.week + '\n' + week : week, note: todayMain ? null : note };
   }
 
   if (sourceType.includes('ralsen')){
