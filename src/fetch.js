@@ -192,7 +192,7 @@ async function buildMenus(sources, previous) {
       ...base,
       ok: false,
       error: out?.error || 'unknown_failure',
-      raw: { ...(out || {}), note: p.source.failNote || null }
+      raw: { ...(out || {}), note: out?.note || p.source.failNote || null }
     });
   }
   return results;

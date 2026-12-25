@@ -100,6 +100,8 @@ export async function fetchElisefarmMenu({ url = PAGES[0] } = {}) {
   const pages = [...new Set([url, ...PAGES])];
   const attempts = [];
   const tried = new Set();
+  let menuPageLoaded = false;
+  let lunchLinkFound = false;
 
   const attempt = async (pdfUrl, pageUrl) => {
     if (tried.has(pdfUrl)) return null;
@@ -120,12 +122,14 @@ export async function fetchElisefarmMenu({ url = PAGES[0] } = {}) {
       const res = await fetchWithTimeout(pageUrl);
       if (!res.ok) { attempts.push(`${pageUrl}: http ${res.status}`); continue; }
       html = await res.text();
+      if (pageUrl === pages[0]) menuPageLoaded = true;
     } catch (err) {
       attempts.push(`${pageUrl}: ${err?.message || err}`);
       continue;
     }
     const pdfs = findLunchPdfs(html, pageUrl, today.week);
     if (!pdfs.length) { attempts.push(`${pageUrl}: no lunch pdf link`); continue; }
+    lunchLinkFound = true;
     for (const pdfUrl of pdfs.slice(0, 3)) {
       const hit = await attempt(pdfUrl, pageUrl);
       if (hit) return hit;
@@ -137,5 +141,7 @@ export async function fetchElisefarmMenu({ url = PAGES[0] } = {}) {
     if (hit) return hit;
   }
 
-  return { ok: false, error: 'lunch_pdf_not_found: ' + attempts.slice(0, 6).join(' | '), url };
+  // The menu page works but links to no lunch PDF: nothing is published, rather than a fetch problem.
+  const note = menuPageLoaded && !lunchLinkFound ? 'Ingen lunchmeny publicerad på hemsidan just nu' : null;
+  return { ok: false, error: 'lunch_pdf_not_found: ' + attempts.slice(0, 6).join(' | '), note, url };
 }
