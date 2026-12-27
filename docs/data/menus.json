@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T13:38:49.857Z",
+  "generatedAt": "2026-12-27T13:49:27.927Z",
   "sourcesUpdatedAt": "2026-11-25T12:00:00+01:00",
   "results": [
     {
       "placeId": "akersberg",
       "placeName": "Stiftsgården Åkersberg",
-      "fetchedAt": "2026-12-26T13:37:06.156Z",
+      "fetchedAt": "2026-12-27T13:47:45.747Z",
       "ok": true,
       "error": null,
       "source": {
@@ -26,7 +26,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-26T13:37:06.968Z",
+      "fetchedAt": "2026-12-27T13:47:47.260Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -45,29 +45,25 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-23T11:43:25.787Z",
-      "ok": true,
-      "error": null,
+      "fetchedAt": "2026-12-27T13:47:51.722Z",
+      "ok": false,
+      "error": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)",
       "source": {
         "type": "gastis-image",
         "pageUrl": "https://hoorsgastis.se/restaurang/lunch/"
       },
       "week": null,
       "raw": {
-        "url": "https://hoorsgastis.se/restaurang/lunch/",
-        "pdfUrl": null,
-        "imageUrl": "https://hoorsgastis.se/wp-content/uploads/2026/12/Lunch-v-51.jpg",
-        "text": null,
-        "ocrText": "& «« LUNCH v.51\n\nng s V.\n\n2 Mår fräscha salladsbuffé, kaffe & kaka ingår. Barn 3-12 år, 85:-\ndag lördag kl. 11.30-18.30\nPläa 225.-; Välkomna!\n\nMÅNDAG:\n\nTISDAG: :\n\nONSDAG:\n\nTORSDAG: ELI 3\n\nFREDAG: j;\n\nLÖRDAG: ; KU\n\n& aut EFN\n\nI - HÖÖRS\n\nI TN TTO\n\nBokå på 0413-220 eller infoehoorsgastis.se Gästg foareg 2Å",
-        "postedAt": null
-      },
-      "stale": true,
-      "staleError": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)"
+        "ok": false,
+        "error": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)",
+        "pageUrl": "https://hoorsgastis.se/restaurang/lunch/",
+        "note": null
+      }
     },
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-26T13:37:24.188Z",
+      "fetchedAt": "2026-12-27T13:48:07.161Z",
       "ok": true,
       "error": null,
       "source": {
@@ -108,12 +104,12 @@
         "postedAt": "2026-12-04T07:33:29.000Z"
       },
       "stale": true,
-      "staleError": "apify_no_lunch_post_found: ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
+      "staleError": "apify_no_lunch_post_found: ocr https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars) | ocr https://scontent-phx1-1.xx.fbcdn.net/v/t39.99422-6/942314345_1558586259416327_78: no lunch text (532 chars) | ocr https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-1/864792492_30063672803221032_1: no lunch text (9 chars)"
     },
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-26T13:38:32.248Z",
+      "fetchedAt": "2026-12-27T13:49:07.260Z",
       "ok": true,
       "error": null,
       "source": {
@@ -135,7 +131,7 @@
     {
       "placeId": "viking",
       "placeName": "Pizzeria Viking",
-      "fetchedAt": "2026-12-26T13:38:32.882Z",
+      "fetchedAt": "2026-12-27T13:49:08.048Z",
       "ok": true,
       "error": null,
       "source": {
@@ -158,7 +154,7 @@
     {
       "placeId": "martens",
       "placeName": "Mårtens Pizzeria",
-      "fetchedAt": "2026-12-26T13:38:34.081Z",
+      "fetchedAt": "2026-12-27T13:49:10.080Z",
       "ok": true,
       "error": null,
       "source": {
@@ -181,7 +177,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-26T13:38:34.826Z",
+      "fetchedAt": "2026-12-27T13:49:10.994Z",
       "ok": true,
       "error": null,
       "source": {
@@ -203,7 +199,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-26T13:38:35.482Z",
+      "fetchedAt": "2026-12-27T13:49:11.971Z",
       "ok": true,
       "error": null,
       "source": {
@@ -225,7 +221,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-26T13:38:36.319Z",
+      "fetchedAt": "2026-12-27T13:49:12.895Z",
       "ok": false,
       "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_52_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_52_SE.pdf: http 404",
       "source": {
@@ -244,7 +240,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-26T13:38:47.735Z",
+      "fetchedAt": "2026-12-27T13:49:25.472Z",
       "ok": true,
       "error": null,
       "source": {
@@ -259,7 +255,7 @@
         "url": "https://hardys.nu/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)\n\nFrån hemsidan just nu:\nHem - Hardys\nSkip to content\nTel. 0413-242 11\nFredagen den 20 november är det PREMIÄR för\nvåra goda Jultallrikar! Välkomna!",
+        "text": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)\n\nFrån hemsidan just nu:\nHem - Hardys\nSkip to content\nTel. 0413-242 11",
         "ocrText": null,
         "postedAt": null
       }
@@ -267,7 +263,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-26T13:38:49.126Z",
+      "fetchedAt": "2026-12-27T13:49:27.134Z",
       "ok": true,
       "error": null,
       "source": {
@@ -288,7 +284,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-26T13:38:49.349Z",
+      "fetchedAt": "2026-12-27T13:49:27.272Z",
       "ok": true,
       "error": null,
       "source": {
