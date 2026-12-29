@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T12:57:13.518Z",
+  "generatedAt": "2026-12-29T16:45:08.928Z",
   "sourcesUpdatedAt": "2026-11-25T12:00:00+01:00",
   "results": [
     {
@@ -28,7 +28,7 @@
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-29T12:55:34.227Z",
+      "fetchedAt": "2026-12-29T16:43:27.488Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -47,7 +47,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-29T12:55:38.223Z",
+      "fetchedAt": "2026-12-29T16:43:31.491Z",
       "ok": false,
       "error": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)",
       "source": {
@@ -65,7 +65,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-29T12:55:49.663Z",
+      "fetchedAt": "2026-12-29T16:43:44.678Z",
       "ok": true,
       "error": null,
       "source": {
@@ -86,7 +86,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-12-29T12:56:04.216Z",
+      "fetchedAt": "2026-12-29T16:44:04.628Z",
       "ok": true,
       "error": null,
       "source": {
@@ -106,7 +106,7 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-29T12:56:46.736Z",
+      "fetchedAt": "2026-12-29T16:44:47.129Z",
       "ok": true,
       "error": null,
       "source": {
@@ -178,7 +178,7 @@
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-29T12:56:56.091Z",
+      "fetchedAt": "2026-12-29T16:44:55.063Z",
       "ok": true,
       "error": null,
       "source": {
@@ -200,7 +200,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-29T12:56:56.623Z",
+      "fetchedAt": "2026-12-29T16:44:55.487Z",
       "ok": true,
       "error": null,
       "source": {
@@ -222,7 +222,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-29T12:56:57.638Z",
+      "fetchedAt": "2026-12-29T16:44:56.664Z",
       "ok": false,
       "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_53_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_53_SE.pdf: http 404",
       "source": {
@@ -241,7 +241,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-29T12:57:11.284Z",
+      "fetchedAt": "2026-12-29T16:45:07.532Z",
       "ok": true,
       "error": null,
       "source": {
@@ -264,7 +264,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-29T12:57:12.503Z",
+      "fetchedAt": "2026-12-29T16:45:08.357Z",
       "ok": true,
       "error": null,
       "source": {
@@ -285,7 +285,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-29T12:57:12.652Z",
+      "fetchedAt": "2026-12-29T16:45:08.444Z",
       "ok": true,
       "error": null,
       "source": {
