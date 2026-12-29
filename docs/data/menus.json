@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T21:00:09.826Z",
+  "generatedAt": "2026-12-29T12:57:13.518Z",
   "sourcesUpdatedAt": "2026-11-25T12:00:00+01:00",
   "results": [
     {
@@ -21,12 +21,14 @@
         "text": "LUNCHMENY V. 53\nMåndag-fredag 11:30-13:30, 150kr. Barn 2-12år 75kr\nLördag-söndag & helgdagar 11:30-14:00, 185kr. Barn 2-12år 95kr\nI lunchbuffé ingår hembakt bröd, smör, salladsbuffé, bordsvatten och kaffe.\nDagens kaka 55 kr\nMåndag 28/12\nLunch: Helstekt kotlett, rosmarin och vitvinssås, äpple och senapchutney, rostad örtpotatis\nVegetarisk: Friterad panoummi, rostad potatis, vitlöksyoghurt\nTisdag 29/12\nLunch: Ugnsbakad kalkonlårfilé, rostade rotfrukter, ratatouille, fetaost, oliver\nVegetarisk: Gnocchi med ratatouille, fetaost, oliver\nOnsdag 30/12\nLunch: Ugnsbakad kolja, örttäcke, kall citron och dillcrème, kokt potatis\nVegetarisk: Svamp Frittata med tomat och bönsallad, kall citron och dillcrème\nTorsdag 31/12\nStängt\nFredag 1/1\nStängt\nLördag 2/11\nLunch: Örtbakad kyckling, stekt svamp, crèmefraiche bearnaise, rostad potatis, tomat och löksallad\nVegetarisk: Örtbakad Quorn, stekt svamp, crèmefraiche bearnaise, rostad potatis, tomat och löksallad\nSöndag 3/1\nLunch: Gremolata bakad fisk, vitvinssås, bakade tomater, spenat, dillpotatis\nVegetarisk: Tortellini med spenat och ricotta, grönsaker, krämig pestosås",
         "ocrText": null,
         "postedAt": null
-      }
+      },
+      "stale": true,
+      "staleError": "lunch_menu_not_found: https://akersberg.se/mat-dryck/: no_dated_lunch_days_found | https://akersberg.se/lunch/: no_dated_lunch_days_found | https://akersberg.se/: no_dated_lunch_days_found"
     },
     {
       "placeId": "caferalsen",
       "placeName": "Café Rälsen",
-      "fetchedAt": "2026-12-28T20:58:36.909Z",
+      "fetchedAt": "2026-12-29T12:55:34.227Z",
       "ok": false,
       "error": "page_fetch_failed:404",
       "source": {
@@ -45,7 +47,7 @@
     {
       "placeId": "hoors-gastis",
       "placeName": "Höörs Gästgifwaregård",
-      "fetchedAt": "2026-12-28T20:58:40.961Z",
+      "fetchedAt": "2026-12-29T12:55:38.223Z",
       "ok": false,
       "error": "all_candidates_failed: ocr https://hoorsgastis.se/wp-content/uploads/2020/09/HG_favicon.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2019/08/logos_footer_99px_2.png: no readable menu (0 chars, 0 days) | ocr https://hoorsgastis.se/wp-content/uploads/2017/02/title_img_dagens_2000x400px.jpg: no readable menu (226 chars, 0 days)",
       "source": {
@@ -63,7 +65,7 @@
     {
       "placeId": "tais",
       "placeName": "Tai's restaurang",
-      "fetchedAt": "2026-12-28T20:58:51.757Z",
+      "fetchedAt": "2026-12-29T12:55:49.663Z",
       "ok": true,
       "error": null,
       "source": {
@@ -84,7 +86,7 @@
     {
       "placeId": "old-fashion",
       "placeName": "Café Old Fashion Höör",
-      "fetchedAt": "2026-12-28T20:59:11.010Z",
+      "fetchedAt": "2026-12-29T12:56:04.216Z",
       "ok": true,
       "error": null,
       "source": {
@@ -104,7 +106,7 @@
     {
       "placeId": "kreta",
       "placeName": "Pizzeria Kreta",
-      "fetchedAt": "2026-12-28T20:59:49.976Z",
+      "fetchedAt": "2026-12-29T12:56:46.736Z",
       "ok": true,
       "error": null,
       "source": {
@@ -144,7 +146,9 @@
         "text": "ummer: 123 184 1337\nLunchpaket\nLunch\nMåndag-Fredag\n11.00 – 14.00\nGäller avhämtning & servering.\nTill alla lunchpaket  ingår 33 cl dryck.\nLUNCHPAKET I 125:-\nPizza nr 1–36,\nHamburgertallrik 90 gr,\nFalafeltallrik,\nFalafelrulle,\nKebab m bröd\nPasträtter 1-3\nLUNCHPAKET II 135:-\nPizza nr 37-59,\nVeganpizzor\nKebabrätter\nFalafel de Lux\nPastarätt nr. 4\nA la Carte nr. 1-3\nHamburgertallrik 150 gr.\nI alla våra goda pizzor ingår tomat och ost\nValfri pizza med glutenfri deg + 40 kr\nAlla pizzor kan fås med mozzarella eller ruccola för +14 kr\nEXTRA PÅLÄGG: Kött +40 kr, Övrigt +20 kr\nVår meny",
         "ocrText": null,
         "postedAt": null
-      }
+      },
+      "stale": true,
+      "staleError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "placeId": "martens",
@@ -167,12 +171,14 @@
         "text": "Avhämtning\nVår meny\nDAGENS LUNCH 1     PRIS: 115KR\nPIZZA 1-9, HALLOUMI, KEBAB I BOX, KYCKLING I BOX, FALAFEL, HAMBURGARE.\nSERVERAS MÅNDAG – FREDAG 11.00 – 14.00\n33 cl läsk, sallad, bdör och kaffe ingår\nDAGENS LUNCH 2     PRIS: 125KR\nPIZZA 10-69, BAKAD POTATIS, SALLAD, A LA CARTÉ, KEBAB, KYCKLING\nSERVERAS MÅNDAG – FREDAG 11.00 – 14.00\n33 cl läsk, sallad, smör och kaffe ingår\nBeställ Avhämtning\nVill du komma i kontakt med oss\nBeställ Avhämtning",
         "ocrText": null,
         "postedAt": null
-      }
+      },
+      "stale": true,
+      "staleError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "placeId": "frosta",
       "placeName": "Frosta Pizzeria",
-      "fetchedAt": "2026-12-28T20:59:53.796Z",
+      "fetchedAt": "2026-12-29T12:56:56.091Z",
       "ok": true,
       "error": null,
       "source": {
@@ -194,7 +200,7 @@
     {
       "placeId": "onuma",
       "placeName": "On-Uma Thai Mat",
-      "fetchedAt": "2026-12-28T20:59:54.495Z",
+      "fetchedAt": "2026-12-29T12:56:56.623Z",
       "ok": true,
       "error": null,
       "source": {
@@ -216,7 +222,7 @@
     {
       "placeId": "elisefarm",
       "placeName": "Elisefarm",
-      "fetchedAt": "2026-12-28T20:59:55.386Z",
+      "fetchedAt": "2026-12-29T12:56:57.638Z",
       "ok": false,
       "error": "lunch_pdf_not_found: https://elisefarm.se/boka-bord/: no lunch pdf link | https://elisefarm.se/restaurang/: no lunch pdf link | https://elisefarm.se/: no lunch pdf link | https://elisefarm.se/wp-content/uploads/2026/12/Lunch_53_SE.pdf: http 404 | https://elisefarm.se/wp-content/uploads/2026/11/Lunch_53_SE.pdf: http 404",
       "source": {
@@ -235,7 +241,7 @@
     {
       "placeId": "hardys",
       "placeName": "Hardys",
-      "fetchedAt": "2026-12-28T21:00:07.044Z",
+      "fetchedAt": "2026-12-29T12:57:11.284Z",
       "ok": true,
       "error": null,
       "source": {
@@ -250,7 +256,7 @@
         "url": "https://hardys.nu/",
         "pdfUrl": null,
         "imageUrl": null,
-        "text": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)\n\nFrån hemsidan just nu:\nHem - Hardys\nSkip to content\nTel. 0413-242 11",
+        "text": "Hemlagade Favoriter – 138:- (148:- med dryck)\nServeras med kokt potatis eller mos.\nPannbiff – sallad, tomat, lingon, stekt lök\nKöttbullar – sallad, tomat, lingon\nStekt fläsk med löksås – sallad, tomat, lingon\nPytt i panna – sallad, tomat, ägg, rödbetor\nSkånsk kålpudding – sallad, tomat, lingon\nKöttfärslimpa med bacon – sallad, tomat, lingon\nVitlöksgömma – sallad, tomat, lingon, bombdressing\nStekt sill – lingon, rå lök\n(Menyn avläst från hardys.nu/hemlagade-favoriter, matsedel jan 2026)\n\nFrån hemsidan just nu:\nEtt ögonblick bara…\nLoader\nVänligen vänta medan din förfrågan verifieras…",
         "ocrText": null,
         "postedAt": null
       }
@@ -258,7 +264,7 @@
     {
       "placeId": "matokaka",
       "placeName": "MAT & KaKa",
-      "fetchedAt": "2026-12-28T21:00:08.827Z",
+      "fetchedAt": "2026-12-29T12:57:12.503Z",
       "ok": true,
       "error": null,
       "source": {
@@ -279,7 +285,7 @@
     {
       "placeId": "eddisgrill",
       "placeName": "Eddi's Grill",
-      "fetchedAt": "2026-12-28T21:00:09.200Z",
+      "fetchedAt": "2026-12-29T12:57:12.652Z",
       "ok": true,
       "error": null,
       "source": {
